@@ -1,0 +1,264 @@
+{
+  "taskId": "C3-R3-EVIDENCE-PLAN-01",
+  "lifecycle": "PROPOSED_NON_OPERATIONAL",
+  "authorityDisposition": {
+    "implementation": "NONE",
+    "execution": "NONE",
+    "normativeAmendment": "NONE",
+    "acceptance": "NONE",
+    "productionPromotion": "NONE"
+  },
+  "investigationScope": "Read-only inspection of listed C3/R3/R2 sources and prior reports; SHA-256/byte/LF inventory; source-based selector coverage analysis.",
+  "sourceIdentityMethod": "SHA-256/bytes recomputed from exact absolute paths. LF is count of 0x0A bytes; ZIP line count null.",
+  "deliverable": {
+    "report": {
+      "path": "D:\\Downloads\\ICE_C3_ORACLE_R3_EVIDENCE_PLAN_PREPARATION_R1\\ICE_C3_ORACLE_R3_EVIDENCE_PLAN_PREPARATION_R1.md",
+      "sha256": "21E8D775DB2D1B84A332861B73BC5D6FE7BD66A3709EE5CACDFE5A01B07E6BA4",
+      "byteCount": 25241,
+      "lfLineCount": 167,
+      "finalLF": false,
+      "status": "VERIFIED"
+    },
+    "manifestSelfHash": "Not embedded because that would be recursive; report the manifest SHA-256 separately."
+  },
+  "sourceArtifacts": [
+    {
+      "id": "S01",
+      "path": "D:\\Documents\\I.C.E.project\\qa\\contextual-comprehension\\ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C3_ISOLATED_RETRIEVAL_SPECIFICATION_R1.md",
+      "role": "C3 contract proposal",
+      "sha256": "22107953246F77FEE92F82A5F5ACDF1473C88426B6B79AB871FC9E7801D5FC7C",
+      "byteCount": 19649,
+      "lfLineCount": 137,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S02",
+      "path": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\ICE_CORE_REPRESENTATION_C3_NORMATIVE_ACCOUNTING_DECISION_CANDIDATE_R3.md",
+      "role": "R3 D01-D08 proposal",
+      "sha256": "0C2FA835947880A078155C9EA5EA43F4F967085D18A1492C275DFF65B80C0CB9",
+      "byteCount": 19021,
+      "lfLineCount": 90,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S03",
+      "path": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\manifest.json",
+      "role": "R3 lifecycle manifest",
+      "sha256": "F52ACAADDB7912628F043DC5A54C6BACDCB6E86A4C9DB2FCC1F503E538349589",
+      "byteCount": 850,
+      "lfLineCount": 27,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S04",
+      "path": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\c3-oracle-nar-operation-ledger-r3.js",
+      "role": "R3 NAR runner",
+      "sha256": "12DECB000777E374B0C9310B4405D1728A08D2095CE8CEC98D7BEED44BDDC6D6",
+      "byteCount": 2175,
+      "lfLineCount": 7,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S05",
+      "path": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\c3-oracle-nar-operation-ledger-r3-qa.js",
+      "role": "R3 NAR QA source",
+      "sha256": "5C799B545895AC5C721B5F6FC9F0A4FA5FB26C620453CAE011469FAC3D76F3E4",
+      "byteCount": 640,
+      "lfLineCount": 1,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S06",
+      "path": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\c3-oracle-normative-alignment-r3.js",
+      "role": "R3 formula helper",
+      "sha256": "2BF2E65F34CCE15D0615EA2CA09D22AFF1D60AD8147F0813625AC85EBD0A90A9",
+      "byteCount": 695,
+      "lfLineCount": 5,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S07",
+      "path": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\c3-oracle-normative-alignment-r3-qa.js",
+      "role": "R3 formula QA source",
+      "sha256": "FBCD8E2EBEE04D0F99584BA8313B771E8D45BF3E40C2C404C96FE7FB93E4AD03",
+      "byteCount": 846,
+      "lfLineCount": 1,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S08",
+      "path": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\c3-oracle-ledger-r2.js",
+      "role": "R3-imported R2 ledger",
+      "sha256": "14007C871DF76353267F764D39A54C0F9127BCD3C685071D36E69B971A3CD94E",
+      "byteCount": 7404,
+      "lfLineCount": 202,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S09",
+      "path": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R2\\GPT_NAR_OPERATION_LEDGER_CANDIDATE_R2\\nar-manifest.json",
+      "role": "R2 candidate manifest",
+      "sha256": "CDD06698492AB328F6453B848038F1789391928393FF81C7DFA005DB49DE84A3",
+      "byteCount": 8943,
+      "lfLineCount": 276,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S10",
+      "path": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R2\\GPT_NAR_OPERATION_LEDGER_CANDIDATE_R2\\c3-oracle-ledger-r2-qa.js",
+      "role": "R2 candidate QA",
+      "sha256": "F739524EF3FE2B11030C63519E19789BF5CDBDB14D5C7E0E438B614D72340CAE",
+      "byteCount": 4032,
+      "lfLineCount": 16,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S11",
+      "path": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R2\\c3-oracle-ledger-r2.js",
+      "role": "distinct R2 root ledger",
+      "sha256": "2A0333BAA6E23F533EA4D31ABBC7936493FFECAD26B907DD72C273339A1A4DDA",
+      "byteCount": 4389,
+      "lfLineCount": 11,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S12",
+      "path": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\c3-oracle-canonical-layout-r2.js",
+      "role": "R3 layout enumerator",
+      "sha256": "CB1617A67ECEAA06926AD3D278981DF30A4D2E20D166F12DDD92F2D4CE16D48D",
+      "byteCount": 27174,
+      "lfLineCount": 572,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S13",
+      "path": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\experiment-local-foundation-structural-r1.js",
+      "role": "R3 structural fixture",
+      "sha256": "8D2A9EAB817C62C40E48969DB9DA29C5A5B0511C2C1C44A0C2A4A3FA4039DB21",
+      "byteCount": 4082,
+      "lfLineCount": 26,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S14",
+      "path": "D:\\Documents\\I.C.E.project\\qa\\contextual-comprehension\\ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C_BUILD_AND_RECONSTRUCTION_SPECIFICATION_R1.md",
+      "role": "accepted C1 layout reference",
+      "sha256": "444FE5843323F72CF4A82773C398EBED5BD3D37592BAE907E654EC393628FCB2",
+      "byteCount": 36636,
+      "lfLineCount": 235,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S15",
+      "path": "D:\\Documents\\I.C.E.project\\qa\\contextual-comprehension\\ICE_CORE_REPRESENTATION_C3_NUMERICAL_ACCOUNTING_POLICY_SUPPLEMENT_R1.md",
+      "role": "C3 accounting supplement proposal",
+      "sha256": "76244A04D40A4EBC31F8DF59CC9AA2B924755B95A6B32B0448BC6216F0D5BA67",
+      "byteCount": 2200,
+      "lfLineCount": 27,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S16",
+      "path": "D:\\Downloads\\ICE_C3_NORMATIVE_ACCOUNTING_RESOLUTION_R2\\ICE_CORE_REPRESENTATION_C3_NORMATIVE_ACCOUNTING_RESOLUTION_R2.md",
+      "role": "R2 accounting proposal",
+      "sha256": "1A84EF7664C4116AA42641BCBD6699B5E5B5506C5F6FB8E8A0978398BF7CD92A",
+      "byteCount": 4455,
+      "lfLineCount": 40,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S17",
+      "path": "D:\\Downloads\\ICE_C3_ORACLE_R3_NAR_EXECUTION_ADEQUACY_ANALYSIS_R1.md",
+      "role": "prior adequacy analysis",
+      "sha256": "2DC051E35812DBB8F9D60E2CF763B70BAEB821CB25B35BD46119B5C977E3DFC9",
+      "byteCount": 11893,
+      "lfLineCount": 87,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S18",
+      "path": "D:\\Downloads\\ICE_C3_ORACLE_R3_NORMATIVE_REGISTRY_AND_DEPENDENCY_RECONCILIATION_R1\\ICE_C3_ORACLE_R3_NORMATIVE_REGISTRY_AND_DEPENDENCY_RECONCILIATION_R1.md",
+      "role": "prior registry/dependency report",
+      "sha256": "87EA6341A215FAC0A1CD5A3F1BC1C8D0057467BDB19229AE49D235E3164691B2",
+      "byteCount": 22099,
+      "lfLineCount": 201,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S19",
+      "path": "D:\\Downloads\\ICE_C3_ORACLE_R3_NORMATIVE_REGISTRY_AND_DEPENDENCY_RECONCILIATION_R1\\ICE_C3_ORACLE_R3_NORMATIVE_REGISTRY_AND_DEPENDENCY_RECONCILIATION_R1.manifest.json",
+      "role": "prior reconciliation manifest",
+      "sha256": "75A20938964A3E271AAE168FD02A0EDE7F36B5A9BF0C5AD410D757084695C5E8",
+      "byteCount": 7487,
+      "lfLineCount": 171,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S20",
+      "path": "D:\\Downloads\\ICE_C3_ORACLE_R3_AUTHORITY_BASELINE_AND_ACCEPTANCE_DISPOSITION_R1\\ICE_C3_ORACLE_R3_AUTHORITY_BASELINE_AND_ACCEPTANCE_DISPOSITION_R1.md",
+      "role": "prior authority report",
+      "sha256": "F2607A1273FED6495F05CF87963942B49970C407458996828C516434DBD03E31",
+      "byteCount": 26789,
+      "lfLineCount": 243,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S21",
+      "path": "D:\\Downloads\\ICE_C3_ORACLE_R3_AUTHORITY_BASELINE_AND_ACCEPTANCE_DISPOSITION_R1\\ICE_C3_ORACLE_R3_AUTHORITY_BASELINE_AND_ACCEPTANCE_DISPOSITION_R1.manifest.json",
+      "role": "prior authority manifest",
+      "sha256": "C12E51DB163465B1E3B55A1017FA12AA17FB81376ED53EEFE726216F2FE43380",
+      "byteCount": 13715,
+      "lfLineCount": 295,
+      "identityStatus": "RECOMPUTED"
+    },
+    {
+      "id": "S22",
+      "path": "D:\\Downloads\\ICE_C3_ORACLE_R3_INTERMEDIATE_SOURCE_REVIEW_R1.zip",
+      "role": "original R3 archive",
+      "sha256": "5274AEB65A266505F6579F5DE7D3A7D390A9F0DC99CA44CFB16807EE3093D6A9",
+      "byteCount": 14261,
+      "lfLineCount": null,
+      "identityStatus": "RECOMPUTED"
+    }
+  ],
+  "unavailableEvidence": [
+    {
+      "item": "Raw R3 NAR invocation traces",
+      "status": "NOT_LOCATED_IN_INSPECTED_SCOPE"
+    },
+    {
+      "item": "R3 exact selector dispatch",
+      "status": "ABSENT_FROM_INSPECTED_RUNNER"
+    },
+    {
+      "item": "Stage 1 validator acceptance for structural fixture",
+      "status": "NOT_ESTABLISHED_BY_LAYOUT_ENUMERATOR"
+    },
+    {
+      "item": "R2 candidate task-stated exact hash",
+      "status": "TRANSCRIPTION_MISMATCH_D39D54_VS_VERIFIED_D39A54"
+    },
+    {
+      "item": "R2 ledger lineage/selection record",
+      "status": "NOT_LOCATED"
+    }
+  ],
+  "filesModified": [
+    "D:\\Downloads\\ICE_C3_ORACLE_R3_EVIDENCE_PLAN_PREPARATION_R1\\ICE_C3_ORACLE_R3_EVIDENCE_PLAN_PREPARATION_R1.md",
+    "D:\\Downloads\\ICE_C3_ORACLE_R3_EVIDENCE_PLAN_PREPARATION_R1\\ICE_C3_ORACLE_R3_EVIDENCE_PLAN_PREPARATION_R1.manifest.json"
+  ],
+  "executionPerformed": {
+    "newR3SelectorTests": false,
+    "newNARScenarios": false,
+    "syntaxChecks": false,
+    "sourceInspection": true,
+    "identityRecomputation": true
+  },
+  "sourceAssertionInventory": {
+    "r3NarQa": 11,
+    "formulaQa": 13,
+    "meaning": "counts in source text only, not executed in this task"
+  },
+  "preservation": "No source, implementation, runtime, runner, QA, normative artifact, repository item, or predecessor archive modified."
+}
+
