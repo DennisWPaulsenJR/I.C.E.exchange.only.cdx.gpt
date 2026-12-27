@@ -1,0 +1,769 @@
+{
+  "schemaVersion": "ice-directive-capability-traceability-evidence-manifest-r1",
+  "taskId": "ICE-DIRECTIVE-CAPABILITY-TRACEABILITY-01",
+  "generatedUtc": "2026-12-27T19:22:11.3460365Z",
+  "repository": {
+    "path": "D:\\Documents\\I.C.E.project",
+    "branch": "master",
+    "head": "808ed6d183e4b45f9e94e674a7a8c6023b673718",
+    "worktreeStatus": "Pre-existing dirty worktree; read-only task made no repository changes.",
+    "baselineStatusCounts": {
+      "modifiedTracked": 12,
+      "untracked": 185,
+      "totalStatusEntries": 197
+    }
+  },
+  "requirementsSource": {
+    "attachmentPath": "C:\\Users\\ctR\\.codex\\attachments\\60d39984-602e-484e-8e90-6a6be6b76611\\Pasted text.txt",
+    "sha256": "5a6b87d5ed7f586e3ff14313fa8c902e0670ae2ad2ac9e4b0c8980fd743ec56a",
+    "byteCount": 6647,
+    "lfCount": 156,
+    "finalLf": false,
+    "requestedCanonicalRepositoryPath": "docs/architecture/ICE_CORE_GOVERNED_MULTIMODAL_INTELLIGENCE_RESOURCE_MASTERY_AND_CONTINUOUS_RECONCILIATION_DIRECTIVES_R1.md",
+    "canonicalRepositoryPathStatus": "MISSING",
+    "substitutionMade": false
+  },
+  "supportingPriorAssessment": {
+    "assessmentSourceInventoryEntries": 82,
+    "priorAssessmentArtifacts": [
+      {
+        "path": "D:\\Downloads\\ICE_CURRENT_SYSTEM_VERSATILITY_AND_SELF_METRICS_ASSESSMENT_R1\\ICE_CURRENT_SYSTEM_VERSATILITY_AND_SELF_METRICS_ASSESSMENT_R1.md",
+        "sha256": "0ef5d90be909c0532caea81416fd653aa38c53c2b1c6d9e8ae712c286c5fc7c8",
+        "byteCount": 14269,
+        "lfCount": 110,
+        "finalLf": true
+      },
+      {
+        "path": "D:\\Downloads\\ICE_CURRENT_SYSTEM_VERSATILITY_AND_SELF_METRICS_ASSESSMENT_R1\\ICE_SELF_TESTING_AND_METRICS_CAPABILITY_ASSESSMENT_R1.md",
+        "sha256": "731d1ecde699aa6eb72bf8dcbfdb994f5f4788e71360da7e0fc3bdcebc9db6fd",
+        "byteCount": 7315,
+        "lfCount": 74,
+        "finalLf": true
+      },
+      {
+        "path": "D:\\Downloads\\ICE_CURRENT_SYSTEM_VERSATILITY_AND_SELF_METRICS_ASSESSMENT_R1\\ICE_CAPABILITY_AND_TEST_EVIDENCE_MANIFEST_R1.json",
+        "sha256": "f16ab5b4814f9b8169e42654ba4db343fc5d60d1a609008239a6716032573ffc",
+        "byteCount": 36563,
+        "lfCount": 1037,
+        "finalLf": true
+      },
+      {
+        "path": "D:\\Downloads\\ICE_CURRENT_SYSTEM_VERSATILITY_AND_SELF_METRICS_ASSESSMENT_R1\\ICE_CAPABILITY_ASSESSMENT_COMPLETION_REPORT_R1.md",
+        "sha256": "0ac686821d4932e7476066c535c1c3c3bde183c8fef5215bf29c7f1f2a0a3a07",
+        "byteCount": 3198,
+        "lfCount": 40,
+        "finalLf": true
+      }
+    ],
+    "testEvidenceSummary": "1252 emitted fixture assertions passed across passing suites; observation-engine static QA passed without emitted assertion count; five VM suites failed before assertions on missing chrome.tabs.onUpdated; no browser-backed integrated execution."
+  },
+  "sourceArtifacts": [
+    {
+      "repositoryRelativePath": "manifest.json",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\manifest.json",
+      "sha256": "7c7eab503cf6b3fa259b31aa2deb2eefa2b35a466185ceb24938de8b798f8a26",
+      "byteCount": 950,
+      "lfCount": 54,
+      "finalLf": true,
+      "evidenceReference": "extension permissions, scripts and runtime boundary",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "background.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\background.js",
+      "sha256": "3dc81a4bd0881104530c709cf892a4d426419835c0d5c56b57f59545df83ddda",
+      "byteCount": 551667,
+      "lfCount": 10017,
+      "finalLf": true,
+      "evidenceReference": "runFullAnalysisPipeline and integration/persistence source",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "content.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\content.js",
+      "sha256": "fbe03a0000f72ac3fa18b186838e2574bfbeda5a456e8704aa9c7602c6d86e31",
+      "byteCount": 53766,
+      "lfCount": 1519,
+      "finalLf": true,
+      "evidenceReference": "collectReadableText and buildCapturePageText",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "engine.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\engine.js",
+      "sha256": "ed5516b379229b4c95f5da4235fac09dc43a43532e90a15fabfffaad251f87f8",
+      "byteCount": 10771,
+      "lfCount": 350,
+      "finalLf": true,
+      "evidenceReference": "local extension resource handling",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "study.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\study.js",
+      "sha256": "717128ab0f6483a5b2ec3bfe4c40b25c4e24d7630c83d20dda1db5e26ef5c782",
+      "byteCount": 1942333,
+      "lfCount": 32158,
+      "finalLf": true,
+      "evidenceReference": "diagnostic and UI timing counters only",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "core-contextual-perception.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\core-contextual-perception.js",
+      "sha256": "6c6e1ea6aaac2ac7a849780cab8e5c4df41d5ad8d7da549d71a360fcb825bb05",
+      "byteCount": 26699,
+      "lfCount": 591,
+      "finalLf": true,
+      "evidenceReference": "deriveContextualPerception",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "core-contextual-situation-assembler.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\core-contextual-situation-assembler.js",
+      "sha256": "0bf576a33dd855b26126f45987c0d3d6b05e17842abd1c247a6cb46782c7b059",
+      "byteCount": 21527,
+      "lfCount": 390,
+      "finalLf": true,
+      "evidenceReference": "bounded situation assembly",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "core-inquiry-plan.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\core-inquiry-plan.js",
+      "sha256": "47ef58d90ed94d8a023f561c2d4855b7f4963bfb5f2abbaf40874c216a0bbfdd",
+      "byteCount": 13918,
+      "lfCount": 143,
+      "finalLf": true,
+      "evidenceReference": "planInquiry",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "core-inquiry-valuation.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\core-inquiry-valuation.js",
+      "sha256": "bdea1fe0467e07b3cae7bdc3193e46a1d7dda2e83ac85ca09fb7260986e76e20",
+      "byteCount": 24698,
+      "lfCount": 378,
+      "finalLf": true,
+      "evidenceReference": "valuateInquiry",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "core-canonical-observation-adapter.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\core-canonical-observation-adapter.js",
+      "sha256": "33fd95deeb6c4b7fed0bb8c5b9ba0d8b7fc4eae7e7871bc5dced4106c3826cb0",
+      "byteCount": 11219,
+      "lfCount": 331,
+      "finalLf": true,
+      "evidenceReference": "canonical observation and provenance adapter",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "core-source-registration-normalizer.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\core-source-registration-normalizer.js",
+      "sha256": "e0989cb9f71d6fcf6088801529b9984cbb21f5a830216c69543aa2bbc3791872",
+      "byteCount": 8628,
+      "lfCount": 224,
+      "finalLf": true,
+      "evidenceReference": "source registration normalization",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "core-multi-input-source-normalizer.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\core-multi-input-source-normalizer.js",
+      "sha256": "1f3e94b3cbefe1cace56d773d53aac8717c6b736c967b5abb503b069180b23c6",
+      "byteCount": 15869,
+      "lfCount": 298,
+      "finalLf": true,
+      "evidenceReference": "synthetic multi-input normalization",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "core-resource-method-registry.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\core-resource-method-registry.js",
+      "sha256": "9c5dfad58ed3341860279ad538e19cdf6b8a1ffabc85f85b6c71555065011aaf",
+      "byteCount": 17205,
+      "lfCount": 155,
+      "finalLf": true,
+      "evidenceReference": "resource descriptor and eligibility registry",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "lens-definition-contract-runtime.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\lens-definition-contract-runtime.js",
+      "sha256": "92a2cfbe03bf949fa0ee017329d432fea6de82f35fb45222e073c806b761b0bd",
+      "byteCount": 8017,
+      "lfCount": 111,
+      "finalLf": true,
+      "evidenceReference": "Lens definition contract",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "lens-reference-compatibility-runtime.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\lens-reference-compatibility-runtime.js",
+      "sha256": "424fa444f5f825359ec2c124bdba14d7ebc278fcf4de5d145bf3cacc115444af",
+      "byteCount": 9617,
+      "lfCount": 137,
+      "finalLf": true,
+      "evidenceReference": "Lens reference compatibility",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "lens-reference-registry-snapshot-runtime.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\lens-reference-registry-snapshot-runtime.js",
+      "sha256": "f8e4d62e81a5c09fe0755fd4497d3624721a79c14f2860743b5764fda20d88f4",
+      "byteCount": 15285,
+      "lfCount": 178,
+      "finalLf": true,
+      "evidenceReference": "registry snapshot contract",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "prevalued-reference-contract-runtime.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\prevalued-reference-contract-runtime.js",
+      "sha256": "7e8ee9448fcc339e8e57d4044c58622f4807c17b61fa5fe6c08545e67960b9a1",
+      "byteCount": 8306,
+      "lfCount": 105,
+      "finalLf": true,
+      "evidenceReference": "prevalued reference boundary",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "native-linguistic-reference-runtime.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\native-linguistic-reference-runtime.js",
+      "sha256": "1313bc45f8ae60501fe9f815ddfdf6dbba66f581e77aa155f6d926f0bf8f82de",
+      "byteCount": 1323,
+      "lfCount": 5,
+      "finalLf": true,
+      "evidenceReference": "bounded linguistic reference behavior",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "linguistic-capability-composition-runtime.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\linguistic-capability-composition-runtime.js",
+      "sha256": "4d6d3751725524e26cdb0e4e86f8ea3c471b8c555f79aa84c8089255fd11de8e",
+      "byteCount": 1225,
+      "lfCount": 6,
+      "finalLf": true,
+      "evidenceReference": "linguistic composition",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "propositional-comprehension-runtime.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\propositional-comprehension-runtime.js",
+      "sha256": "ede5e95858dc1d5d274818271a1a82d27dd84ec0d49e1298d8acfb3bed891715",
+      "byteCount": 1179,
+      "lfCount": 4,
+      "finalLf": true,
+      "evidenceReference": "propositional candidate behavior",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "discourse-comprehension-runtime.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\discourse-comprehension-runtime.js",
+      "sha256": "085d331f327d77e08bf6d5401cfb1db03ac563ca0171e0b3dcd3fdb44a739ba3",
+      "byteCount": 1474,
+      "lfCount": 4,
+      "finalLf": true,
+      "evidenceReference": "discourse candidate behavior",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "governed-reference-resolution-runtime.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\governed-reference-resolution-runtime.js",
+      "sha256": "255489e2e146c33cd02133602d0d91124016ed88c3c687079b307e49aeab2b9d",
+      "byteCount": 1027,
+      "lfCount": 3,
+      "finalLf": true,
+      "evidenceReference": "governed reference resolution",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "causal-evidence-governance-runtime.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\causal-evidence-governance-runtime.js",
+      "sha256": "684dfe7761473d6fee2907aa16ff31d86fbde77a8e93a54c97ceb30e9edd9640",
+      "byteCount": 1133,
+      "lfCount": 5,
+      "finalLf": true,
+      "evidenceReference": "evidence support/challenge and source lineage",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "sqlite-persistence-provider.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\sqlite-persistence-provider.js",
+      "sha256": "3cbe132baa746381db52010e25300c04882d22d52dc6686e0428db7b1e4a7fe4",
+      "byteCount": 3752,
+      "lfCount": 33,
+      "finalLf": true,
+      "evidenceReference": "persistence provider source only",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "PROJECT_DIRECTIVES/MASTER_PROJECT_BUILD_SPEC.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\PROJECT_DIRECTIVES\\MASTER_PROJECT_BUILD_SPEC.md",
+      "sha256": "b730ded72bae41f2fd58da1af6d169530f91b6d06c44f5d34ac1aaa65758b2c0",
+      "byteCount": 26954,
+      "lfCount": 208,
+      "finalLf": true,
+      "evidenceReference": "MPBS-02/03/05/08-14 lifecycle and nonactivation boundaries",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "PROJECT_DIRECTIVES/README.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\PROJECT_DIRECTIVES\\README.md",
+      "sha256": "2879c8560f36864693ebe532c24f3dc3bf988b530d172b929da6e2c84db27e3b",
+      "byteCount": 2835,
+      "lfCount": 33,
+      "finalLf": true,
+      "evidenceReference": "first-read project orientation",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "PROJECT_DIRECTIVES/DIRECTIVE_INDEX.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\PROJECT_DIRECTIVES\\DIRECTIVE_INDEX.md",
+      "sha256": "2b7f93c34e1bc7e57c3472fcefb5e9a98ed3d40b5cb5a15eecd306e77a2c7aad",
+      "byteCount": 4965,
+      "lfCount": 27,
+      "finalLf": true,
+      "evidenceReference": "directive inventory and lifecycle",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "THREAD_ARCHIVE/ICE_CONSTITUTION_V1.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\THREAD_ARCHIVE\\ICE_CONSTITUTION_V1.md",
+      "sha256": "1a9ef312f07c418a6dfe77145c07e73f2820750d6577a7e2343167b8664069b4",
+      "byteCount": 7197,
+      "lfCount": 153,
+      "finalLf": true,
+      "evidenceReference": "Articles I-XV, evidence and authority boundaries",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "THREAD_ARCHIVE/LENS_ARCHITECTURE.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\THREAD_ARCHIVE\\LENS_ARCHITECTURE.md",
+      "sha256": "315a3f3692247ca404b32c749929ab9ed05d22fcf4d312ded6f6be5fa2126070",
+      "byteCount": 8595,
+      "lfCount": 234,
+      "finalLf": true,
+      "evidenceReference": "independent evaluation and nontruth boundary",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "THREAD_ARCHIVE/ARCHITECTURE_INDEX.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\THREAD_ARCHIVE\\ARCHITECTURE_INDEX.md",
+      "sha256": "05788583b0511e0cc6ba8bd9a299b78e69ce48d79a24a48495e57d6eeac48315",
+      "byteCount": 50498,
+      "lfCount": 894,
+      "finalLf": true,
+      "evidenceReference": "historical architecture index",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "docs/architecture/ICE_CORE_INTELLIGENCE_DIRECTIVES_R1.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\docs\\architecture\\ICE_CORE_INTELLIGENCE_DIRECTIVES_R1.md",
+      "sha256": "f6abac6b53278c021a24b29dc7e58ddf7aa301341fc9f29ff37b23da30fd2691",
+      "byteCount": 11530,
+      "lfCount": 128,
+      "finalLf": true,
+      "evidenceReference": "proposed Core direction and CIDR-01 conflict",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "docs/implementation/ICE_IMPLEMENTATION_GOVERNANCE_REPORT.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\docs\\implementation\\ICE_IMPLEMENTATION_GOVERNANCE_REPORT.md",
+      "sha256": "fdaa5fd110a4786dffb26772d0c64ef1a50ee7181e78f41d03338174a33a2f21",
+      "byteCount": 4819,
+      "lfCount": 125,
+      "finalLf": true,
+      "evidenceReference": "implementation/governance status evidence",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "docs/implementation/ICE_RUNTIME_REFACTOR_GOVERNANCE.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\docs\\implementation\\ICE_RUNTIME_REFACTOR_GOVERNANCE.md",
+      "sha256": "8f1dc47e623ebdc752ca476b1a6b3fd710169f66a29d5c44a6e9efa2754cbc13",
+      "byteCount": 3965,
+      "lfCount": 130,
+      "finalLf": true,
+      "evidenceReference": "runtime refactor governance",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/contextual-comprehension/ICE_CORE_INQUIRY_VALUATION_CONTRACT_R1.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\contextual-comprehension\\ICE_CORE_INQUIRY_VALUATION_CONTRACT_R1.md",
+      "sha256": "46b3c9524041daf2d0946123424201cfff50866fac774ef1cbdbeef697f3c09d",
+      "byteCount": 55035,
+      "lfCount": 333,
+      "finalLf": true,
+      "evidenceReference": "proposed inquiry valuation contract",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/contextual-comprehension/ICE_CORE_INQUIRY_EVIDENCE_ROLE_PRODUCER_CONTRACT_R1.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\contextual-comprehension\\ICE_CORE_INQUIRY_EVIDENCE_ROLE_PRODUCER_CONTRACT_R1.md",
+      "sha256": "35ceeb6dbf2f10455c87329569ae73bca23f9783df6b33604f201a7f86c5ce99",
+      "byteCount": 37417,
+      "lfCount": 402,
+      "finalLf": true,
+      "evidenceReference": "proposed evidence-role producer boundary",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/contextual-comprehension/ICE_CORE_INQUIRY_EVIDENCE_ROLE_VALUATION_HANDOFF_CONTRACT_R1.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\contextual-comprehension\\ICE_CORE_INQUIRY_EVIDENCE_ROLE_VALUATION_HANDOFF_CONTRACT_R1.md",
+      "sha256": "31d8164b6c47f46e6764faad98aa4120b8323b5e0cb33f097648e4654d26b613",
+      "byteCount": 37144,
+      "lfCount": 589,
+      "finalLf": true,
+      "evidenceReference": "proposed producer-valuation handoff",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/contextual-comprehension/ICE_CORE_FOUNDATIONAL_SEMANTIC_AND_EMBODIED_INTELLIGENCE_ARCHITECTURE_R1.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\contextual-comprehension\\ICE_CORE_FOUNDATIONAL_SEMANTIC_AND_EMBODIED_INTELLIGENCE_ARCHITECTURE_R1.md",
+      "sha256": "33adf8db82b0c65d208854eea9f1fd580c1e3c85cf53fa2720bd861dbe7b3308",
+      "byteCount": 16388,
+      "lfCount": 126,
+      "finalLf": true,
+      "evidenceReference": "prospective semantic/embodied architecture",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/contextual-comprehension/ICE_CORE_SEMANTIC_REFERENCE_ALLOCATION_AND_CANDIDATE_INTELLIGENCE_LIFECYCLE_CONTRACT_R1.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\contextual-comprehension\\ICE_CORE_SEMANTIC_REFERENCE_ALLOCATION_AND_CANDIDATE_INTELLIGENCE_LIFECYCLE_CONTRACT_R1.md",
+      "sha256": "836c924be6a5fd3e5320ffc2fe0568c1f6cf9f5d4cca4d89484306d3f3193718",
+      "byteCount": 14822,
+      "lfCount": 140,
+      "finalLf": true,
+      "evidenceReference": "proposed semantic reference lifecycle",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/contextual-comprehension/ICE_INTERNAL_LENS_BUILD_ARCHITECTURE_R1.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\contextual-comprehension\\ICE_INTERNAL_LENS_BUILD_ARCHITECTURE_R1.md",
+      "sha256": "c06fcf046752275e055687210e62527236f7b2393a656b29c639c9a7ad251003",
+      "byteCount": 10899,
+      "lfCount": 98,
+      "finalLf": true,
+      "evidenceReference": "proposed Lens construction lifecycle and missing authority",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/contextual-comprehension/ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C_BUILD_AND_RECONSTRUCTION_SPECIFICATION_R1.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\contextual-comprehension\\ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C_BUILD_AND_RECONSTRUCTION_SPECIFICATION_R1.md",
+      "sha256": "444fe5843323f72cf4a82773c398ebed5bd3d37592bae907e654ec393628fcb2",
+      "byteCount": 36636,
+      "lfCount": 235,
+      "finalLf": true,
+      "evidenceReference": "C-0 bounded numerical specification",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/contextual-comprehension/ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C_BUILD_AND_RECONSTRUCTION_VERIFICATION_R1.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\contextual-comprehension\\ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C_BUILD_AND_RECONSTRUCTION_VERIFICATION_R1.md",
+      "sha256": "05632f69a38520388e0ff4e41c49d8d65ee02f73d4ca58c725f8a6e15857fac9",
+      "byteCount": 32422,
+      "lfCount": 276,
+      "finalLf": true,
+      "evidenceReference": "C-1 reported verification evidence",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/contextual-comprehension/ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C2_CANONICAL_EQUIVALENCE_VERIFICATION_SPECIFICATION_R1.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\contextual-comprehension\\ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C2_CANONICAL_EQUIVALENCE_VERIFICATION_SPECIFICATION_R1.md",
+      "sha256": "bcdccf267a6e8909aaedc27f2784745a7b4d17a126c2010637529109ea047add",
+      "byteCount": 16289,
+      "lfCount": 172,
+      "finalLf": true,
+      "evidenceReference": "C-2 equivalence specification",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/contextual-comprehension/ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C2_INDEPENDENT_GPT_ACCEPTANCE_R1.md",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\contextual-comprehension\\ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C2_INDEPENDENT_GPT_ACCEPTANCE_R1.md",
+      "sha256": "43b37157c2d2a86d17b45b35c00d1da1630f1e54e539c060ef5f6cd8588aca39",
+      "byteCount": 4797,
+      "lfCount": 52,
+      "finalLf": true,
+      "evidenceReference": "C-2 bounded acceptance and retained qualifications",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/contextual-pipeline-demo-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\contextual-pipeline-demo-qa.js",
+      "sha256": "4f4118ad2d19165677f4b7e91f9c403b89a20694834d384f418153689a6ede9c",
+      "byteCount": 4630,
+      "lfCount": 44,
+      "finalLf": true,
+      "evidenceReference": "Node demo fixture test",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/contextual-perception-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\contextual-perception-qa.js",
+      "sha256": "c69a63371c04796a530c57c16c17e28fe0480d9303d66db869b2973939359a57",
+      "byteCount": 14167,
+      "lfCount": 211,
+      "finalLf": true,
+      "evidenceReference": "contextual perception fixture QA",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/contextual-situation-assembler-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\contextual-situation-assembler-qa.js",
+      "sha256": "68187e93c9e184e31bb1f2a87a6e1c568e525f1b024fb8a45a91b931e1f30156",
+      "byteCount": 10981,
+      "lfCount": 187,
+      "finalLf": true,
+      "evidenceReference": "situation assembly fixture QA",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/inquiry-plan-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\inquiry-plan-qa.js",
+      "sha256": "9c9646343e47633dd499e259d1719a56c9aa2ed61f7fbc8bb94bd23fdea38b84",
+      "byteCount": 12374,
+      "lfCount": 109,
+      "finalLf": true,
+      "evidenceReference": "inquiry plan fixture QA",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/inquiry-valuation-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\inquiry-valuation-qa.js",
+      "sha256": "24e335f07ac00d5b017fa2fe4e936a548838e7400917fb1a30397a5350cf56e6",
+      "byteCount": 18920,
+      "lfCount": 265,
+      "finalLf": true,
+      "evidenceReference": "inquiry valuation fixture QA",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/canonical-observation-adapter-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\canonical-observation-adapter-qa.js",
+      "sha256": "12a090a8d5d612cd7aedf2c4c4eb9ec8de4fa8aecd4332bfa2821f249cd6e77c",
+      "byteCount": 9349,
+      "lfCount": 195,
+      "finalLf": true,
+      "evidenceReference": "canonical observation adapter QA",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/temporal-discourse-r34-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\temporal-discourse-r34-qa.js",
+      "sha256": "13e4b761805a74f35b5cfc6ded24b3e259c61a7204fa052cae2cdaef357986a7",
+      "byteCount": 4143,
+      "lfCount": 48,
+      "finalLf": true,
+      "evidenceReference": "temporal discourse QA",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/propositional-comprehension-r32-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\propositional-comprehension-r32-qa.js",
+      "sha256": "5a1a753f689dc5858f30c34b59c3bd231e3278a98cf37ccdcdde93cd26d60653",
+      "byteCount": 1246,
+      "lfCount": 2,
+      "finalLf": true,
+      "evidenceReference": "propositional comprehension QA",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/lens-definition-contract-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\lens-definition-contract-qa.js",
+      "sha256": "6923125b01022a467f65ce34876f1168b3577e7bde90205f294df4a27896d7df",
+      "byteCount": 9350,
+      "lfCount": 101,
+      "finalLf": true,
+      "evidenceReference": "Lens definition QA",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/lens-reference-registry-snapshot-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\lens-reference-registry-snapshot-qa.js",
+      "sha256": "bcbc4e8281505082f34f6b0ccca0a09ef2ef946d0d60845eb492ae627bbb8b07",
+      "byteCount": 10678,
+      "lfCount": 37,
+      "finalLf": true,
+      "evidenceReference": "Lens registry snapshot QA",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/observation-engine-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\observation-engine-qa.js",
+      "sha256": "4068cf75fd5fa6ffaa73c1c49f1b30cde9801124f6519f725160a693418be194",
+      "byteCount": 7355,
+      "lfCount": 117,
+      "finalLf": true,
+      "evidenceReference": "static observation engine QA; no emitted count",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/linguistic-resource-r28-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\linguistic-resource-r28-qa.js",
+      "sha256": "5fd596687bfcfd240144784dd3a3a66d2b31fccef341c5d62335b0c18178aded",
+      "byteCount": 1448,
+      "lfCount": 2,
+      "finalLf": true,
+      "evidenceReference": "linguistic QA; realLinguisticExecutions zero",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/linguistic-composition-r29-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\linguistic-composition-r29-qa.js",
+      "sha256": "072c8c8afba7c6f278a09fc926535061b2e8eabc9dd296a2d485e5753c9b0947",
+      "byteCount": 1061,
+      "lfCount": 2,
+      "finalLf": true,
+      "evidenceReference": "linguistic composition coverage QA",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/deeper-syntax-r30-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\deeper-syntax-r30-qa.js",
+      "sha256": "f76e35a3b49a44f7e7598653958dd99abe81808d1fd09d657db012665ed0f712",
+      "byteCount": 1358,
+      "lfCount": 2,
+      "finalLf": true,
+      "evidenceReference": "deeper syntax QA",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/discourse-comprehension-r33-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\discourse-comprehension-r33-qa.js",
+      "sha256": "cdece2a61698eb78c0a0e49ea170c659c07fccef21f81338215685c00ab120c4",
+      "byteCount": 1341,
+      "lfCount": 2,
+      "finalLf": true,
+      "evidenceReference": "discourse comprehension QA",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/governed-reference-resolution-r31-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\governed-reference-resolution-r31-qa.js",
+      "sha256": "de90b27e5e89bf0909aaec226bd10291d3b9cec1d1b575e8f36633606130c08d",
+      "byteCount": 1426,
+      "lfCount": 2,
+      "finalLf": true,
+      "evidenceReference": "governed reference QA",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/causal-evidence-governance-r39-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\causal-evidence-governance-r39-qa.js",
+      "sha256": "a44af62d65c8bec470b1bfb09ee81f6cf5a15a58af5511e86058edaff2f5d9c4",
+      "byteCount": 2210,
+      "lfCount": 1,
+      "finalLf": true,
+      "evidenceReference": "causal evidence governance fixture QA",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/core-scriptural-comprehension-benchmark-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\core-scriptural-comprehension-benchmark-qa.js",
+      "sha256": "28faf6fd2ce0c3c64ecfcddb8ee8a20d58f80f594902327d6174ddfe4360661f",
+      "byteCount": 5447,
+      "lfCount": 103,
+      "finalLf": true,
+      "evidenceReference": "two synthetic benchmark fixtures only",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/multi-input-source-normalizer-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\multi-input-source-normalizer-qa.js",
+      "sha256": "b2f5c340a596bfbf5a62aac7f7292faf82e54d9e0973f70e4f94fdf39ed0fb07",
+      "byteCount": 16930,
+      "lfCount": 213,
+      "finalLf": true,
+      "evidenceReference": "20 synthetic candidates, unresolved outcomes",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/source-set-admission-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\source-set-admission-qa.js",
+      "sha256": "0b5f517e6ba7b14023277ba25ba265d22636273ca1d671117dcdd6629a715f23",
+      "byteCount": 9065,
+      "lfCount": 143,
+      "finalLf": true,
+      "evidenceReference": "source set admission fixture QA",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/source-set-ephemeral-selection-registry-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\source-set-ephemeral-selection-registry-qa.js",
+      "sha256": "fa6ff17dfb013b81bf4fb1a7e279c4428e3ae8808e65e4026dea49cd663330d7",
+      "byteCount": 10956,
+      "lfCount": 127,
+      "finalLf": true,
+      "evidenceReference": "ephemeral selection fixture QA",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/resource-method-registry-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\resource-method-registry-qa.js",
+      "sha256": "50c6c66cf9f48ec8d2a6955dfd010ff12548eb5b61ed739fd673c82f555d3899",
+      "byteCount": 11875,
+      "lfCount": 138,
+      "finalLf": true,
+      "evidenceReference": "descriptor/eligibility tests; no retrieval or method execution",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/lens-reference-compatibility-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\lens-reference-compatibility-qa.js",
+      "sha256": "64a59c0ab79de6fa47b34311a5016ecf90938d17cf303c82a41a2ef25aecab97",
+      "byteCount": 11303,
+      "lfCount": 27,
+      "finalLf": true,
+      "evidenceReference": "Lens compatibility fixtures",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    },
+    {
+      "repositoryRelativePath": "qa/prevalued-reference-contract-qa.js",
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\prevalued-reference-contract-qa.js",
+      "sha256": "f95de39eba1790676d434360b117b07de713dac7149f352a3b812fc97ae2c8e7",
+      "byteCount": 9456,
+      "lfCount": 102,
+      "finalLf": true,
+      "evidenceReference": "prevalued reference fixtures",
+      "observation": "Current worktree bytes inspected or identity-verified; lifecycle and scope are not inferred from filename."
+    }
+  ],
+  "deliverables": [
+    {
+      "path": "D:\\Downloads\\ICE_DIRECTIVE_CAPABILITY_TRACEABILITY_R1\\ICE_DIRECTIVE_CAPABILITY_TRACEABILITY_MATRIX_R1.md",
+      "sha256": "cbcb9eadd3bc34437a6619a21c02e10a63d85b1b09040c2f271e53ba1e254f7e",
+      "byteCount": 19521,
+      "lfCount": 52,
+      "finalLf": true
+    },
+    {
+      "path": "D:\\Downloads\\ICE_DIRECTIVE_CAPABILITY_TRACEABILITY_R1\\ICE_CORE_CAPABILITY_GAP_AND_DEPENDENCY_ANALYSIS_R1.md",
+      "sha256": "06bea51c3d7ee34c0238028a82b7e9a2ccfdb342c40896b494447604a6add8a2",
+      "byteCount": 12417,
+      "lfCount": 98,
+      "finalLf": true
+    },
+    {
+      "path": "D:\\Downloads\\ICE_DIRECTIVE_CAPABILITY_TRACEABILITY_R1\\ICE_RECOMMENDED_ENGINEERING_SEQUENCE_R1.md",
+      "sha256": "108c04f9a4c0ee2b991f034817b20f65299453d6d469313e16577082f5ea89ef",
+      "byteCount": 11242,
+      "lfCount": 133,
+      "finalLf": true
+    },
+    {
+      "path": "D:\\Downloads\\ICE_DIRECTIVE_CAPABILITY_TRACEABILITY_R1\\ICE_DIRECTIVE_TRACEABILITY_COMPLETION_REPORT_R1.md",
+      "sha256": "0cb84f6fd339f27ed42aa6791c6fb16820d1e1f8ea346e6849ad66cd4d37634a",
+      "byteCount": 4013,
+      "lfCount": 37,
+      "finalLf": true
+    }
+  ],
+  "limitations": [
+    "Evidence is repository/worktree snapshot and fixture-bounded.",
+    "No browser-backed pipeline, external AI, sensory device, training/backpropagation, hardware operation or consequential action executed.",
+    "Proposed documents are not treated as adopted authority.",
+    "No C3-R3 files were modified, executed, accepted or promoted.",
+    "Manifest does not self-hash. Its identity is returned in the completion handoff."
+  ]
+}
