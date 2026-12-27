@@ -1,0 +1,663 @@
+{
+  "manifest_id": "ICE_CORE_PERCEPTION_FOUNDATION_READINESS_R1",
+  "lifecycle": "READ_ONLY_EVIDENCE",
+  "repository": {
+    "path": "D:\\Documents\\I.C.E.project",
+    "branch": "master",
+    "head": "808ed6d183e4b45f9e94e674a7a8c6023b673718",
+    "initial_head": "808ed6d183e4b45f9e94e674a7a8c6023b673718",
+    "final_head": "808ed6d183e4b45f9e94e674a7a8c6023b673718",
+    "initial_worktree_counts": {
+      "total_status_entries": 197,
+      "untracked_status_entries": 185,
+      "modified_tracked": 12
+    },
+    "final_worktree_counts": {
+      "total_status_entries": 197,
+      "untracked_status_entries": 185,
+      "modified_tracked": 12
+    },
+    "current_status_paths": [
+      "PROJECT_DIRECTIVES/MASTER_PROJECT_BUILD_SPEC.md",
+      "QA_REPORTS/latest-study-panel-report.md",
+      "background.js",
+      "content.js",
+      "engine.js",
+      "popup.html",
+      "popup.js",
+      "qa/contextual-comprehension/ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C_BUILD_AND_RECONSTRUCTION_SPECIFICATION_R1.md",
+      "qa/matthew1-extension-qa.js",
+      "qa/matthew2-extension-qa.js",
+      "qa/matthew3-extension-qa.js",
+      "qa/matthew5-extension-qa.js",
+      "PROJECT_DIRECTIVES/REVIEW_HANDOFFS/",
+      "contextual-pipeline-demo-bundle.js",
+      "core-canonical-observation-adapter.js",
+      "core-contextual-perception.js",
+      "core-contextual-situation-assembler.js",
+      "core-governed-evaluation-selection-binding.js",
+      "core-inquiry-evidence-role-producer.js",
+      "core-inquiry-evidence-role-valuation-handoff.js",
+      "core-inquiry-plan.js",
+      "core-inquiry-valuation.js",
+      "core-minimal-descriptor-consumer.js",
+      "core-minimal-descriptor-integration-preflight.js",
+      "core-minimal-descriptor-validator.js",
+      "core-multi-input-source-normalizer.js",
+      "core-resource-method-registry.js",
+      "core-source-registration-normalizer.js",
+      "debug.log",
+      "governed-recipient-authorization-evidence-coverage-gap-planning-runtime.js",
+      "historical-registry-authority-evidence-runtime.js",
+      "historical-registry-contract-runtime.js",
+      "historical-registry-installation-context-binding-contract-runtime.js",
+      "historical-registry-installation-context-establishment-evidence-runtime.js",
+      "historical-registry-installation-context-establishment-verification-runtime.js",
+      "historical-registry-installation-principal-contract-runtime.js",
+      "historical-registry-installation-principal-creation-intent-contract-runtime.js",
+      "historical-registry-integration-readiness-runtime.js",
+      "historical-registry-operation-coordinator-runtime.js",
+      "historical-registry-r2-result-review-conformance-adapter-runtime.js",
+      "historical-registry-static-issuer-policy-matching-assessor-runtime.js",
+      "historical-registry-static-issuer-policy-runtime.js",
+      "historical-registry-subject-validation-adapter-runtime.js",
+      "historical-registry-trusted-caller-verifier-runtime.js",
+      "lens-definition-contract-runtime.js",
+      "lens-reference-compatibility-runtime.js",
+      "lens-reference-registry-snapshot-runtime.js",
+      "output/",
+      "prevalued-reference-contract-runtime.js",
+      "qa/build-contextual-pipeline-demo-bundle.js",
+      "qa/canonical-observation-adapter-qa.js",
+      "qa/contextual-comprehension/BENCHMARK_REPORT.md",
+      "qa/contextual-comprehension/GOVERNED_RELATIONSHIP_SEMANTICS_R1.md",
+      "qa/contextual-comprehension/ICE_ARCHITECTURAL_PROPOSAL_REPOSITORY_RECONCILIATION_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_CONSTRUCTIVE_LANGUAGE_AND_CONTEXTUAL_PRESENTATION_STANDARD_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C1_INDEPENDENT_GPT_ACCEPTANCE_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C2_CANONICAL_EQUIVALENCE_VERIFICATION_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C2_CANONICAL_EQUIVALENCE_VERIFICATION_SPECIFICATION_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C2_INDEPENDENT_GPT_ACCEPTANCE_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C3_ISOLATED_RETRIEVAL_SPECIFICATION_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C3_ISOLATED_RETRIEVAL_VERIFICATION_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C_ACCOUNTING_NORMATIVE_ACCEPTANCE_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C_ACCOUNTING_NORMATIVE_SUPPLEMENT_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C_BUILD_AND_RECONSTRUCTION_VERIFICATION_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_FOUNDATIONAL_INTELLIGENCE_COMPILER_FEASIBILITY_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_FOUNDATIONAL_INTELLIGENCE_EXPERIMENT_PRE_IMPLEMENTATION_CONFORMANCE_AND_READINESS_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_FOUNDATIONAL_SEMANTIC_AND_EMBODIED_INTELLIGENCE_ARCHITECTURE_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_GOVERNED_EVALUATION_SELECTION_BINDING_CONTRACT_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_INQUIRY_EVIDENCE_ROLE_PRODUCER_CONTRACT_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_INQUIRY_EVIDENCE_ROLE_VALUATION_HANDOFF_CONTRACT_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_INQUIRY_VALUATION_CONTRACT_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_INTELLIGENCE_BASELINE_PREPARATION_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_REPRESENTATION_C3_EXPECTED_VALUE_ORACLE_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_REPRESENTATION_C3_NORMATIVE_ACCOUNTING_CLOSURE_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_REPRESENTATION_C3_NUMERICAL_ACCOUNTING_POLICY_SUPPLEMENT_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_SCRIPTURAL_COMPREHENSION_BENCHMARK_BASELINE_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_SCRIPTURAL_COMPREHENSION_BENCHMARK_FIXTURE_CONTRACT_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_SCRIPTURAL_COMPREHENSION_BENCHMARK_RUNNER_FINAL_VERIFICATION_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_SCRIPTURAL_COMPREHENSION_BENCHMARK_RUNNER_REMEDIATION_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_SCRIPTURAL_COMPREHENSION_BENCHMARK_RUNNER_VERIFICATION_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_SCRIPTURAL_EXTERNAL_SOURCE_QUALIFICATION_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_SCRIPTURAL_SOURCE_CONTROLLED_ACQUISITION_AND_INTEGRITY_VERIFICATION_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_SCRIPTURAL_SOURCE_CONTROLLED_ACQUISITION_RETRY_R1.md",
+      "qa/contextual-comprehension/ICE_CORE_SCRIPTURAL_SOURCE_QUALIFICATION_AND_REGISTRATION_PREPARATION_R1.md",
+      "qa/contextual-comprehension/ICE_STAGE2C_CHECKPOINT_2F1_R1.zip",
+      "qa/contextual-comprehension/ICE_STAGE2C_CHECKPOINT_2F1_REMEDIATION_REPORT_R1.md",
+      "qa/contextual-comprehension/ICE_STAGE2C_CHECKPOINT_3A_OUTPUT_ACCOUNTING_IMPLEMENTATION_PLAN_R1.md",
+      "qa/contextual-comprehension/ICE_STAGE2C_CHECKPOINT_3B1_OUTPUT_PHASE_CLASSIFICATION_REPORT_R1.md",
+      "qa/contextual-comprehension/ICE_STAGE2C_CHECKPOINT_3B2_SUCCESS_ENVELOPE_ACCOUNTING_REPORT_R1.md",
+      "qa/contextual-comprehension/ICE_STAGE2C_CHECKPOINT_4A_FOCUSED_ACCOUNTING_QA_VERIFICATION_R1.md",
+      "qa/contextual-comprehension/ICE_STAGE2C_CHECKPOINT_5A_COMPREHENSIVE_VERIFICATION_AND_CLOSURE_R1.md",
+      "qa/contextual-comprehension/ICE_STAGE2C_CHECKPOINT_5B_VALID_INPUT_RESOURCE_BOUNDARY_FEASIBILITY_R1.md",
+      "qa/contextual-comprehension/ICE_STAGE2C_CHECKPOINT_5C_REMAINING_RESOURCE_BOUNDARY_PROOF_R1.md",
+      "qa/contextual-comprehension/ICE_STAGE2C_CHECKPOINT_5D_FINAL_WORK_BOUND_RECONCILIATION_R1.md",
+      "qa/contextual-comprehension/ICE_STAGE2C_CHECKPOINT_5E_CLOSED_COST_MODEL_R1.md",
+      "qa/contextual-comprehension/ICE_STAGE2C_CHECKPOINT_5F_WORK_BOUND_WITNESS_AND_RESIDUAL_RISK_R1.md",
+      "qa/contextual-comprehension/ICE_STAGE2C_CHECKPOINT_6A_RESIDUAL_VERIFICATION_GOVERNANCE_DISPOSITION_R1.md",
+      "qa/contextual-comprehension/ICE_STAGE2C_CHECKPOINT_6B_GOVERNANCE_DECISION_RECORD_PROPOSED_R1.md",
+      "qa/contextual-comprehension/ICE_STAGE2C_CHECKPOINT_6C_FOUNDER_DECISION_AND_AUTHORITY_RECONCILIATION_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_CONSUMER_BOUNDARY_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_CONSUMER_DECISION_CLOSURE_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_CONSUMER_DECISION_REGISTER_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_CONSUMER_FINAL_ACCEPTANCE_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_CONSUMER_IMPLEMENTATION_CONTRACT_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_CONSUMER_IMPLEMENTATION_QA_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_CONSUMER_INDEPENDENT_AUDIT_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_CONSUMER_QA_SPEC_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_CONSUMER_READINESS_AUDIT_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_CONSUMER_READINESS_REAUDIT_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_CONTRACT_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_DECISION_CLOSURE_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_GOVERNANCE_OWNERSHIP_APPROVAL_INSTRUMENT_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_GOVERNED_INTEGRATION_ARCHITECTURE_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_GOVERNED_INTEGRATION_DECISION_REGISTER_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_GOVERNED_INTEGRATION_QA_SPEC_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_IMPLEMENTATION_CONTRACT_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_IMPLEMENTATION_QA_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_INTEGRATION_DEPENDENCY_CLOSURE_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_INTEGRATION_PREFLIGHT_CONTRACT_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_INTEGRATION_PREFLIGHT_QA_FINAL_CLOSURE_AUDIT_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_INTEGRATION_PREFLIGHT_QA_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_INTEGRATION_PREFLIGHT_QA_REPRODUCIBILITY_AUDIT_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_INTEGRATION_PREFLIGHT_READINESS_AUDIT_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_INTEGRATION_PREFLIGHT_READINESS_REAUDIT_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_OPERATIONAL_AUTHORITY_DECISION_PACKET_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_OPERATIONAL_DELIVERY_CONTRACT_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_OPERATIONAL_DELIVERY_DECISION_REGISTER_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_OPERATIONAL_DELIVERY_QA_SPEC_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_OPERATIONAL_INTEGRATION_DEPENDENCY_ASSESSMENT_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_PREFLIGHT_INDEPENDENT_ACCEPTANCE_AUDIT_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_PREFLIGHT_METADATA_AMENDMENT_ACCEPTANCE_AUDIT_R1.md",
+      "qa/contextual-comprehension/MINIMAL_DESCRIPTOR_QA_SPEC_R1.md",
+      "qa/contextual-comprehension/RELATIONSHIP_CONTRACT_ACCEPTANCE_AUDIT_R1.md",
+      "qa/contextual-comprehension/RELATIONSHIP_CONTRACT_DECISION_REGISTER_R1.md",
+      "qa/contextual-comprehension/results.json",
+      "qa/contextual-comprehension/run-benchmark.js",
+      "qa/contextual-comprehension/scenarios.json",
+      "qa/contextual-perception-qa.js",
+      "qa/contextual-pipeline-demo-browser-qa.js",
+      "qa/contextual-pipeline-demo-qa.js",
+      "qa/contextual-situation-assembler-qa.js",
+      "qa/core-scriptural-comprehension-benchmark-qa.js",
+      "qa/core-scriptural-comprehension-benchmark-runner.js",
+      "qa/experiments/",
+      "qa/explicit-ephemeral-capture-boundary-qa.js",
+      "qa/extension-functional-startup-qa.js",
+      "qa/extension-functional-startup-server.js",
+      "qa/fixtures/",
+      "qa/governed-evaluation-selection-binding-qa.js",
+      "qa/historical-registry-authority-evidence-qa.js",
+      "qa/historical-registry-contract-qa.js",
+      "qa/historical-registry-installation-context-binding-contract-qa.js",
+      "qa/historical-registry-installation-context-establishment-evidence-qa.js",
+      "qa/historical-registry-installation-context-establishment-verification-qa.js",
+      "qa/historical-registry-installation-principal-contract-qa.js",
+      "qa/historical-registry-installation-principal-creation-intent-contract-qa.js",
+      "qa/historical-registry-integration-readiness-qa.js",
+      "qa/historical-registry-operation-coordinator-qa.js",
+      "qa/historical-registry-r2-result-review-conformance-adapter-qa.js",
+      "qa/historical-registry-static-issuer-policy-matching-assessor-qa.js",
+      "qa/historical-registry-static-issuer-policy-qa.js",
+      "qa/historical-registry-subject-validation-adapter-qa.js",
+      "qa/historical-registry-trusted-caller-verifier-qa.js",
+      "qa/inquiry-evidence-role-producer-qa.js",
+      "qa/inquiry-evidence-role-valuation-handoff-qa.js",
+      "qa/inquiry-plan-qa.js",
+      "qa/inquiry-valuation-qa.js",
+      "qa/lens-definition-contract-qa.js",
+      "qa/lens-reference-compatibility-qa.js",
+      "qa/lens-reference-registry-snapshot-qa.js",
+      "qa/minimal-descriptor-consumer-qa.js",
+      "qa/minimal-descriptor-integration-preflight-qa.js",
+      "qa/minimal-descriptor-validator-qa.js",
+      "qa/multi-input-source-normalizer-qa.js",
+      "qa/popup-initialization-qa.js",
+      "qa/prevalued-reference-contract-qa.js",
+      "qa/registry-cross-snapshot-lineage-qa.js",
+      "qa/registry-supersession-chain-qa.js",
+      "qa/resource-method-registry-qa.js",
+      "qa/source-local-semantic-builder-qa.js",
+      "qa/source-set-admission-qa.js",
+      "qa/source-set-background-review-bridge-qa.js",
+      "qa/source-set-ephemeral-selection-registry-qa.js",
+      "qa/source-set-member-semantic-qa.js",
+      "qa/source-set-review-projection-qa.js",
+      "qa/source-set-sequential-semantic-qa.js",
+      "qa/source-set-trusted-producer-qa.js",
+      "qa/start-contextual-pipeline-manual-fixture.js",
+      "registry-cross-snapshot-lineage-runtime.js",
+      "registry-supersession-chain-runtime.js",
+      "source-set-admission-runtime.js",
+      "source-set-background-review-bridge.js",
+      "source-set-ephemeral-selection-registry.js",
+      "source-set-member-semantic-runtime.js",
+      "source-set-review-projection-runtime.js",
+      "source-set-sequential-semantic-runtime.js",
+      "tmp/"
+    ]
+  },
+  "runtime_environment": {
+    "platform": "Windows x64",
+    "node": "v25.9.0"
+  },
+  "executed_suites": [
+    {
+      "exit_code": 0,
+      "command": "node qa/contextual-pipeline-demo-qa.js",
+      "result": "PASS",
+      "qualification": "Node simulation; browserVerification NOT_RUN",
+      "checks": 22
+    },
+    {
+      "exit_code": 0,
+      "command": "node qa/contextual-perception-qa.js",
+      "result": "PASS",
+      "checks": 351
+    },
+    {
+      "exit_code": 0,
+      "command": "node qa/contextual-situation-assembler-qa.js",
+      "result": "PASS",
+      "checks": 180
+    },
+    {
+      "exit_code": 0,
+      "command": "node qa/inquiry-plan-qa.js",
+      "result": "PASS",
+      "checks": 48
+    },
+    {
+      "exit_code": 0,
+      "command": "node qa/inquiry-valuation-qa.js",
+      "result": "PASS",
+      "checks": 262
+    },
+    {
+      "count_kind": "named checks",
+      "exit_code": 0,
+      "command": "node qa/canonical-observation-adapter-qa.js",
+      "result": "PASS",
+      "checks": 19
+    },
+    {
+      "exit_code": 0,
+      "command": "node qa/multi-input-source-normalizer-qa.js",
+      "result": "PASS",
+      "qualification": "20 synthetic candidates unresolved",
+      "checks": 16
+    },
+    {
+      "exit_code": 0,
+      "command": "node qa/temporal-discourse-r34-qa.js",
+      "result": "PASS",
+      "checks": 20
+    },
+    {
+      "exit_code": 0,
+      "command": "node qa/propositional-comprehension-r32-qa.js",
+      "result": "PASS",
+      "checks": 9
+    },
+    {
+      "exit_code": 0,
+      "command": "node qa/discourse-comprehension-r33-qa.js",
+      "result": "PASS",
+      "checks": 8
+    },
+    {
+      "exit_code": 0,
+      "command": "node qa/governed-reference-resolution-r31-qa.js",
+      "result": "PASS",
+      "checks": 6
+    },
+    {
+      "exit_code": 0,
+      "command": "node qa/causal-evidence-governance-r39-qa.js",
+      "result": "PASS",
+      "checks": 28
+    },
+    {
+      "exit_code": 0,
+      "command": "node qa/contextual-pipeline-demo-browser-qa.js",
+      "result": "PASS",
+      "qualification": "static checks only; browserVerification NOT_RUN",
+      "checks": 18
+    },
+    {
+      "exit_code": 0,
+      "command": "node qa/observation-engine-qa.js",
+      "result": "PASS",
+      "qualification": "suite emitted no assertion/check count",
+      "checks": null
+    },
+    {
+      "exit_code": 0,
+      "command": "node qa/resource-method-registry-qa.js",
+      "result": "PASS",
+      "qualification": "retrievals and method executions 0",
+      "checks": 32
+    },
+    {
+      "exit_code": 0,
+      "command": "node qa/source-set-admission-qa.js",
+      "result": "PASS",
+      "checks": 38
+    },
+    {
+      "exit_code": 0,
+      "command": "node qa/source-set-ephemeral-selection-registry-qa.js",
+      "result": "PASS",
+      "qualification": "storage writes and browser endpoints 0",
+      "checks": 30
+    }
+  ],
+  "emitted_check_total": 1087,
+  "source_identity_inventory": [
+    {
+      "path": "content.js",
+      "sha256": "fbe03a0000f72ac3fa18b186838e2574bfbeda5a456e8704aa9c7602c6d86e31",
+      "bytes": 53766,
+      "lf_count": 1519,
+      "final_lf": true
+    },
+    {
+      "path": "background.js",
+      "sha256": "3dc81a4bd0881104530c709cf892a4d426419835c0d5c56b57f59545df83ddda",
+      "bytes": 551667,
+      "lf_count": 10017,
+      "final_lf": true
+    },
+    {
+      "path": "popup.js",
+      "sha256": "63805874941524c6f20005edb74374ac6155a83e0d356fc7d6a7d9812b6e0772",
+      "bytes": 135474,
+      "lf_count": 3412,
+      "final_lf": true
+    },
+    {
+      "path": "popup.html",
+      "sha256": "f07d6ab38837f59366aa2ff16ca490c7d475a2abb546ca3541a164fa604d095b",
+      "bytes": 13989,
+      "lf_count": 529,
+      "final_lf": true
+    },
+    {
+      "path": "engine.js",
+      "sha256": "ed5516b379229b4c95f5da4235fac09dc43a43532e90a15fabfffaad251f87f8",
+      "bytes": 10771,
+      "lf_count": 350,
+      "final_lf": true
+    },
+    {
+      "path": "source-local-semantic-builder-runtime.js",
+      "sha256": "cfc3b96ff99426288a5e017d84e8066a1a9595ad4d81dba5c45a90a23ddf026f",
+      "bytes": 2397,
+      "lf_count": 35,
+      "final_lf": true
+    },
+    {
+      "path": "core-contextual-perception.js",
+      "sha256": "6c6e1ea6aaac2ac7a849780cab8e5c4df41d5ad8d7da549d71a360fcb825bb05",
+      "bytes": 26699,
+      "lf_count": 591,
+      "final_lf": true
+    },
+    {
+      "path": "core-contextual-situation-assembler.js",
+      "sha256": "0bf576a33dd855b26126f45987c0d3d6b05e17842abd1c247a6cb46782c7b059",
+      "bytes": 21527,
+      "lf_count": 390,
+      "final_lf": true
+    },
+    {
+      "path": "core-canonical-observation-adapter.js",
+      "sha256": "33fd95deeb6c4b7fed0bb8c5b9ba0d8b7fc4eae7e7871bc5dced4106c3826cb0",
+      "bytes": 11219,
+      "lf_count": 331,
+      "final_lf": true
+    },
+    {
+      "path": "core-multi-input-source-normalizer.js",
+      "sha256": "1f3e94b3cbefe1cace56d773d53aac8717c6b736c967b5abb503b069180b23c6",
+      "bytes": 15869,
+      "lf_count": 298,
+      "final_lf": true
+    },
+    {
+      "path": "core-inquiry-plan.js",
+      "sha256": "47ef58d90ed94d8a023f561c2d4855b7f4963bfb5f2abbaf40874c216a0bbfdd",
+      "bytes": 13918,
+      "lf_count": 143,
+      "final_lf": true
+    },
+    {
+      "path": "core-inquiry-valuation.js",
+      "sha256": "bdea1fe0467e07b3cae7bdc3193e46a1d7dda2e83ac85ca09fb7260986e76e20",
+      "bytes": 24698,
+      "lf_count": 378,
+      "final_lf": true
+    },
+    {
+      "path": "contextual-pipeline-demo-bundle.js",
+      "sha256": "8b94530302ca50c437cc7a3b0ed94706cb154b2dc0c72c77606e8fa55ab5fd46",
+      "bytes": 90279,
+      "lf_count": 1383,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\contextual-pipeline-demo-qa.js",
+      "sha256": "4f4118ad2d19165677f4b7e91f9c403b89a20694834d384f418153689a6ede9c",
+      "bytes": 4630,
+      "lf_count": 44,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\contextual-perception-qa.js",
+      "sha256": "c69a63371c04796a530c57c16c17e28fe0480d9303d66db869b2973939359a57",
+      "bytes": 14167,
+      "lf_count": 211,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\contextual-situation-assembler-qa.js",
+      "sha256": "68187e93c9e184e31bb1f2a87a6e1c568e525f1b024fb8a45a91b931e1f30156",
+      "bytes": 10981,
+      "lf_count": 187,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\inquiry-plan-qa.js",
+      "sha256": "9c9646343e47633dd499e259d1719a56c9aa2ed61f7fbc8bb94bd23fdea38b84",
+      "bytes": 12374,
+      "lf_count": 109,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\inquiry-valuation-qa.js",
+      "sha256": "24e335f07ac00d5b017fa2fe4e936a548838e7400917fb1a30397a5350cf56e6",
+      "bytes": 18920,
+      "lf_count": 265,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\canonical-observation-adapter-qa.js",
+      "sha256": "12a090a8d5d612cd7aedf2c4c4eb9ec8de4fa8aecd4332bfa2821f249cd6e77c",
+      "bytes": 9349,
+      "lf_count": 195,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\multi-input-source-normalizer-qa.js",
+      "sha256": "b2f5c340a596bfbf5a62aac7f7292faf82e54d9e0973f70e4f94fdf39ed0fb07",
+      "bytes": 16930,
+      "lf_count": 213,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\temporal-discourse-r34-qa.js",
+      "sha256": "13e4b761805a74f35b5cfc6ded24b3e259c61a7204fa052cae2cdaef357986a7",
+      "bytes": 4143,
+      "lf_count": 48,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\propositional-comprehension-r32-qa.js",
+      "sha256": "5a1a753f689dc5858f30c34b59c3bd231e3278a98cf37ccdcdde93cd26d60653",
+      "bytes": 1246,
+      "lf_count": 2,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\discourse-comprehension-r33-qa.js",
+      "sha256": "cdece2a61698eb78c0a0e49ea170c659c07fccef21f81338215685c00ab120c4",
+      "bytes": 1341,
+      "lf_count": 2,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\governed-reference-resolution-r31-qa.js",
+      "sha256": "de90b27e5e89bf0909aaec226bd10291d3b9cec1d1b575e8f36633606130c08d",
+      "bytes": 1426,
+      "lf_count": 2,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\causal-evidence-governance-r39-qa.js",
+      "sha256": "a44af62d65c8bec470b1bfb09ee81f6cf5a15a58af5511e86058edaff2f5d9c4",
+      "bytes": 2210,
+      "lf_count": 1,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\contextual-pipeline-demo-browser-qa.js",
+      "sha256": "6a16740a898de5be3a0bc4ce5a574f17e3cec8d244a096cecb1f850a6c2aec55",
+      "bytes": 3000,
+      "lf_count": 51,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\observation-engine-qa.js",
+      "sha256": "4068cf75fd5fa6ffaa73c1c49f1b30cde9801124f6519f725160a693418be194",
+      "bytes": 7355,
+      "lf_count": 117,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\resource-method-registry-qa.js",
+      "sha256": "50c6c66cf9f48ec8d2a6955dfd010ff12548eb5b61ed739fd673c82f555d3899",
+      "bytes": 11875,
+      "lf_count": 138,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\source-set-admission-qa.js",
+      "sha256": "0b5f517e6ba7b14023277ba25ba265d22636273ca1d671117dcdd6629a715f23",
+      "bytes": 9065,
+      "lf_count": 143,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\source-set-ephemeral-selection-registry-qa.js",
+      "sha256": "fa6ff17dfb013b81bf4fb1a7e279c4428e3ae8808e65e4026dea49cd663330d7",
+      "bytes": 10956,
+      "lf_count": 127,
+      "final_lf": true
+    },
+    {
+      "path": "qa\\source-local-semantic-builder-qa.js",
+      "sha256": "15ba13f993423eeb30d94ed550138008659531e9e51ba3fb1bb9e1853fe65db3",
+      "bytes": 4320,
+      "lf_count": 29,
+      "final_lf": true
+    },
+    {
+      "path": "docs\\architecture\\ICE_CORE_INTELLIGENCE_DIRECTIVES_R1.md",
+      "sha256": "f6abac6b53278c021a24b29dc7e58ddf7aa301341fc9f29ff37b23da30fd2691",
+      "bytes": 11530,
+      "lf_count": 128,
+      "final_lf": true
+    },
+    {
+      "path": "THREAD_ARCHIVE\\LENS_ARCHITECTURE.md",
+      "sha256": "315a3f3692247ca404b32c749929ab9ed05d22fcf4d312ded6f6be5fa2126070",
+      "bytes": 8595,
+      "lf_count": 234,
+      "final_lf": true
+    },
+    {
+      "path": "THREAD_ARCHIVE\\ICE_CONSTITUTION_V1.md",
+      "sha256": "1a9ef312f07c418a6dfe77145c07e73f2820750d6577a7e2343167b8664069b4",
+      "bytes": 7197,
+      "lf_count": 153,
+      "final_lf": true
+    },
+    {
+      "path": "PROJECT_DIRECTIVES\\MASTER_PROJECT_BUILD_SPEC.md",
+      "sha256": "b730ded72bae41f2fd58da1af6d169530f91b6d06c44f5d34ac1aaa65758b2c0",
+      "bytes": 26954,
+      "lf_count": 208,
+      "final_lf": true
+    }
+  ],
+  "prior_assessment_identity_inventory": [
+    {
+      "path": "ICE_DIRECTIVE_CAPABILITY_TRACEABILITY_MATRIX_R1.md",
+      "sha256": "cbcb9eadd3bc34437a6619a21c02e10a63d85b1b09040c2f271e53ba1e254f7e",
+      "bytes": 19521,
+      "lf_count": 52,
+      "final_lf": true
+    },
+    {
+      "path": "ICE_CORE_CAPABILITY_GAP_AND_DEPENDENCY_ANALYSIS_R1.md",
+      "sha256": "06bea51c3d7ee34c0238028a82b7e9a2ccfdb342c40896b494447604a6add8a2",
+      "bytes": 12417,
+      "lf_count": 98,
+      "final_lf": true
+    },
+    {
+      "path": "ICE_RECOMMENDED_ENGINEERING_SEQUENCE_R1.md",
+      "sha256": "108c04f9a4c0ee2b991f034817b20f65299453d6d469313e16577082f5ea89ef",
+      "bytes": 11242,
+      "lf_count": 133,
+      "final_lf": true
+    },
+    {
+      "path": "ICE_CURRENT_SYSTEM_VERSATILITY_AND_SELF_METRICS_ASSESSMENT_R1.md",
+      "sha256": "0ef5d90be909c0532caea81416fd653aa38c53c2b1c6d9e8ae712c286c5fc7c8",
+      "bytes": 14269,
+      "lf_count": 110,
+      "final_lf": true
+    }
+  ],
+  "deliverable_identity_inventory": [
+    {
+      "path": "ICE_CORE_PERCEPTION_EXECUTION_AND_INTEGRATION_MAP_R1.md",
+      "sha256": "82372d270aaf015d83fc7847cfbfb20c4ae9b406f828312256fedf8b31567af4",
+      "bytes": 14456,
+      "lf_count": 106,
+      "final_lf": true
+    },
+    {
+      "path": "ICE_CORE_PERCEPTION_FIRST_IMPLEMENTATION_RECOMMENDATION_R1.md",
+      "sha256": "ca1d64f392fe992879812f437117578c1f92293ee1a3e0939ed51953fee1e532",
+      "bytes": 7228,
+      "lf_count": 79,
+      "final_lf": true
+    },
+    {
+      "path": "ICE_CORE_PERCEPTION_FOUNDATION_CAPABILITY_ASSESSMENT_R1.md",
+      "sha256": "c359d6e82e41bd9274a2aa4fd7d90b6723606df9398357aac30a128bc88e1cc6",
+      "bytes": 12404,
+      "lf_count": 69,
+      "final_lf": true
+    },
+    {
+      "path": "ICE_CORE_PERCEPTION_FOUNDATION_COMPLETION_REPORT_R1.md",
+      "sha256": "6e76aaa9d96321278081e153ba0d7bdcc9e97388b903b950a46e1b74ce5bf9fe",
+      "bytes": 6823,
+      "lf_count": 79,
+      "final_lf": true
+    },
+    {
+      "path": "ICE_CORE_PERCEPTION_PROVENANCE_AND_UNCERTAINTY_REVIEW_R1.md",
+      "sha256": "e1fab1ed3bf44a8917634ea9ee0008217139db1bd2e5742c65ebb20fcab7c6c7",
+      "bytes": 13997,
+      "lf_count": 87,
+      "final_lf": true
+    }
+  ],
+  "limitations": [
+    "Browser verification was not run.",
+    "The normal persisted browser analysis path was not run.",
+    "qa/source-local-semantic-builder-qa.js previously failed before assertions because its VM stub lacked chrome.tabs.onUpdated; it was not retried.",
+    "Observation Engine QA passed but emitted no count.",
+    "No source files, tests, fixtures, contracts or repository state were changed by this task."
+  ],
+  "exchange_reference": {
+    "role": "prior traceability evidence reference",
+    "commit": "55e3750c9ddad6ff1cc21f4acb5e9a983a68ab0e",
+    "repository": "DennisWPaulsenJR/I.C.E.exchange.only.cdx.gpt",
+    "current_task_publication": "NOT_PERFORMED"
+  }
+}
