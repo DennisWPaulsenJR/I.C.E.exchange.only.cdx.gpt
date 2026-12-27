@@ -1,0 +1,240 @@
+{
+  "taskId": "C3-R3-RUNTIME-DISCOVERY-01",
+  "lifecycle": "FOUNDER_AUTHORIZED_DISCOVERY_ONLY",
+  "status": "C3_R3_RUNTIME_DISCOVERY_COMPLETE_READY_FOR_GPT_REVIEW",
+  "inspectedAtUtc": "2026-12-26 23:50 UTC",
+  "report": {
+    "absolutePath": "D:\\Downloads\\ICE_C3_ORACLE_R3_RUNTIME_DISCOVERY_R1\\ICE_C3_ORACLE_R3_RUNTIME_DISCOVERY_R1.md",
+    "sha256": "5984744A64564C8AE228FA1330C40FC6EE8EF35689D1FD36E5DD306B03175ABB",
+    "byteCount": 21501,
+    "lineFeedCount": 145
+  },
+  "selectorDispositionCounts": {
+    "supported": 0,
+    "partiallySupported": 11,
+    "unsupported": 0,
+    "indeterminate": 0
+  },
+  "sourceArtifactsInspected": [
+    {
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\contextual-comprehension\\ICE_CORE_EXPERIMENT_LOCAL_INTELLIGENCE_REPRESENTATION_C3_ISOLATED_RETRIEVAL_SPECIFICATION_R1.md",
+      "sha256": "22107953246F77FEE92F82A5F5ACDF1473C88426B6B79AB871FC9E7801D5FC7C",
+      "byteCount": 19649,
+      "lineFeedCount": 137,
+      "provenance": "untracked in local project worktree; no commit provenance"
+    },
+    {
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\experiments\\foundational-intelligence\\experiment-local-representation-c-r2.js",
+      "sha256": "CF6CC38FD5D415F872CCB937B098C11095D6BB39A68615744241D006404F7573",
+      "byteCount": 64327,
+      "lineFeedCount": 291,
+      "provenance": "untracked in local project worktree; no commit provenance"
+    },
+    {
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\experiments\\foundational-intelligence\\experiment-local-representation-c-r1.js",
+      "sha256": "3430A467743E7680143CB14977F48650AE3C64248A4DE803318137516A4F5D98",
+      "byteCount": 42404,
+      "lineFeedCount": 210,
+      "provenance": "untracked in local project worktree; no commit provenance"
+    },
+    {
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\experiments\\foundational-intelligence\\experiment-local-representation-b-r1.js",
+      "sha256": "FF41BB308A2E0F4DCAF35E4F33709E1CDE2156976841786061C45AC5B3BFEF1C",
+      "byteCount": 35352,
+      "lineFeedCount": 421,
+      "provenance": "untracked in local project worktree; no commit provenance"
+    },
+    {
+      "absolutePath": "D:\\Documents\\I.C.E.project\\qa\\experiments\\foundational-intelligence\\experiment-local-foundation-r1.js",
+      "sha256": "C21AB91D71448F52100AE1B5688E17ED3FC58391312A34B069C8B14FCB510E8E",
+      "byteCount": 31319,
+      "lineFeedCount": 238,
+      "provenance": "untracked in local project worktree; no commit provenance"
+    },
+    {
+      "absolutePath": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\c3-oracle-nar-operation-ledger-r2.js",
+      "sha256": "E6E90E0306154FE89DDC4DF679433C03ED41C221BBD25373732806EF9147C28B",
+      "byteCount": 29338,
+      "lineFeedCount": 526,
+      "provenance": "local file; no repository commit asserted"
+    },
+    {
+      "absolutePath": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\c3-oracle-canonical-layout-r2.js",
+      "sha256": "CB1617A67ECEAA06926AD3D278981DF30A4D2E20D166F12DDD92F2D4CE16D48D",
+      "byteCount": 27174,
+      "lineFeedCount": 572,
+      "provenance": "local file; no repository commit asserted"
+    },
+    {
+      "absolutePath": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\c3-oracle-ledger-r2.js",
+      "sha256": "14007C871DF76353267F764D39A54C0F9127BCD3C685071D36E69B971A3CD94E",
+      "byteCount": 7404,
+      "lineFeedCount": 202,
+      "provenance": "local file; no repository commit asserted"
+    },
+    {
+      "absolutePath": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R2\\c3-oracle-ledger-r2.js",
+      "sha256": "2A0333BAA6E23F533EA4D31ABBC7936493FFECAD26B907DD72C273339A1A4DDA",
+      "byteCount": 4389,
+      "lineFeedCount": 11,
+      "provenance": "local file; no repository commit asserted"
+    },
+    {
+      "absolutePath": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\c3-oracle-formulas-r2-request-lookup.js",
+      "sha256": "993C05686ECB548A923DC7EE9559728964FB64198E0175CFC059FCFD26DB86DB",
+      "byteCount": 8185,
+      "lineFeedCount": 139,
+      "provenance": "local file; no repository commit asserted"
+    },
+    {
+      "absolutePath": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\c3-oracle-formulas-r2-decode-output.js",
+      "sha256": "9A58FF3645A5EDF4504D80D6A8126E181985815B07592DC6EEB716ACC6611B54",
+      "byteCount": 4462,
+      "lineFeedCount": 74,
+      "provenance": "local file; no repository commit asserted"
+    },
+    {
+      "absolutePath": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\experiment-local-foundation-structural-r1.js",
+      "sha256": "8D2A9EAB817C62C40E48969DB9DA29C5A5B0511C2C1C44A0C2A4A3FA4039DB21",
+      "byteCount": 4082,
+      "lineFeedCount": 26,
+      "provenance": "local file; no repository commit asserted"
+    },
+    {
+      "absolutePath": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\c3-oracle-nar-operation-ledger-r3.js",
+      "sha256": "12DECB000777E374B0C9310B4405D1728A08D2095CE8CEC98D7BEED44BDDC6D6",
+      "byteCount": 2175,
+      "lineFeedCount": 7,
+      "provenance": "local file; no repository commit asserted"
+    },
+    {
+      "absolutePath": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\c3-oracle-nar-operation-ledger-r3-qa.js",
+      "sha256": "5C799B545895AC5C721B5F6FC9F0A4FA5FB26C620453CAE011469FAC3D76F3E4",
+      "byteCount": 640,
+      "lineFeedCount": 1,
+      "provenance": "local file; no repository commit asserted"
+    },
+    {
+      "absolutePath": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\c3-oracle-normative-alignment-r3.js",
+      "sha256": "2BF2E65F34CCE15D0615EA2CA09D22AFF1D60AD8147F0813625AC85EBD0A90A9",
+      "byteCount": 695,
+      "lineFeedCount": 5,
+      "provenance": "local file; no repository commit asserted"
+    },
+    {
+      "absolutePath": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\c3-oracle-normative-alignment-r3-qa.js",
+      "sha256": "FBCD8E2EBEE04D0F99584BA8313B771E8D45BF3E40C2C404C96FE7FB93E4AD03",
+      "byteCount": 846,
+      "lineFeedCount": 1,
+      "provenance": "local file; no repository commit asserted"
+    },
+    {
+      "absolutePath": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\manifest.json",
+      "sha256": "F52ACAADDB7912628F043DC5A54C6BACDCB6E86A4C9DB2FCC1F503E538349589",
+      "byteCount": 850,
+      "lineFeedCount": 27,
+      "provenance": "local file; no repository commit asserted"
+    },
+    {
+      "absolutePath": "D:\\Downloads\\ICE_C3_ORACLE_R3_EVIDENCE_PLAN_PREPARATION_R1\\ICE_C3_ORACLE_R3_EVIDENCE_PLAN_PREPARATION_R1.md",
+      "sha256": "21E8D775DB2D1B84A332861B73BC5D6FE7BD66A3709EE5CACDFE5A01B07E6BA4",
+      "byteCount": 25241,
+      "lineFeedCount": 167,
+      "provenance": "local file; no repository commit asserted"
+    },
+    {
+      "absolutePath": "D:\\Downloads\\ICE_C3_OPERATION_LEDGER_ORACLE_R3\\GPT_FOUNDER_APPROVED_ALIGNMENT_CANDIDATE_R1\\ICE_CORE_REPRESENTATION_C3_NORMATIVE_ACCOUNTING_DECISION_CANDIDATE_R3.md",
+      "sha256": "0C2FA835947880A078155C9EA5EA43F4F967085D18A1492C275DFF65B80C0CB9",
+      "byteCount": 19021,
+      "lineFeedCount": 90,
+      "provenance": "local file; no repository commit asserted"
+    },
+    {
+      "absolutePath": "D:\\Downloads\\ICE_C3_ORACLE_R3_INTERMEDIATE_SOURCE_REVIEW_R1.zip",
+      "sha256": "5274AEB65A266505F6579F5DE7D3A7D390A9F0DC99CA44CFB16807EE3093D6A9",
+      "byteCount": 14261,
+      "lineFeedCount": null,
+      "provenance": "local file; no repository commit asserted"
+    }
+  ],
+  "investigationCoverage": [
+    "Read-only inspection of local project worktree master HEAD and worktree list",
+    "Static review of C-R2 retrieval request and selector dispatch; no module execution",
+    "Static review of B-R1 alternate selector registry and dispatch",
+    "Static review of C1 export inventory and direct Stage-1 dependency",
+    "Static review of proposed C3 selector specification",
+    "Static review of R3 NAR R2 runner imports, internal selection model, and scenario mapping",
+    "Read-only inspection of preserved R3 intermediate ZIP entry names and SHA-256 values",
+    "Independent identity checks for workspace-root and R3-imported R2 ledgers"
+  ],
+  "filesCreated": [
+    "D:\\Downloads\\ICE_C3_ORACLE_R3_RUNTIME_DISCOVERY_R1\\ICE_C3_ORACLE_R3_RUNTIME_DISCOVERY_R1.md",
+    "D:\\Downloads\\ICE_C3_ORACLE_R3_RUNTIME_DISCOVERY_R1\\ICE_C3_ORACLE_R3_RUNTIME_DISCOVERY_R1.manifest.json"
+  ],
+  "filesModified": [],
+  "executionAndTesting": {
+    "runtimeExecution": "NOT_RUN",
+    "selectorInvocations": "NONE",
+    "narScenarios": "NOT_RUN",
+    "qaSuites": "NOT_RUN",
+    "syntaxChecks": "NOT_RUN",
+    "sourceChanges": "NONE"
+  },
+  "unresolvedFindings": [
+    "C-R2 runtime and Stage-1 dependency are untracked local files with no commit-addressed provenance",
+    "Duplicate retrieveRepresentation declarations at source lines 221 and 248; load behavior not verified",
+    "No selector execution evidence was produced",
+    "C3 and D01-D08 remain proposed/non-operational; no authority or adoption decision was made"
+  ],
+  "r2LedgerIdentityPreservation": [
+    {
+      "kind": "workspace-root",
+      "sha256": "2A0333BAA6E23F533EA4D31ABBC7936493FFECAD26B907DD72C273339A1A4DDA",
+      "byteCount": 4389,
+      "selected": false
+    },
+    {
+      "kind": "R3-imported",
+      "sha256": "14007C871DF76353267F764D39A54C0F9127BCD3C685071D36E69B971A3CD94E",
+      "byteCount": 7404,
+      "selected": false
+    }
+  ],
+  "preservedArchiveMembers": [
+    {
+      "name": "c3-oracle-normative-alignment-r3.js",
+      "sha256": "2BF2E65F34CCE15D0615EA2CA09D22AFF1D60AD8147F0813625AC85EBD0A90A9",
+      "byteCount": 695
+    },
+    {
+      "name": "c3-oracle-normative-alignment-r3-qa.js",
+      "sha256": "FBCD8E2EBEE04D0F99584BA8313B771E8D45BF3E40C2C404C96FE7FB93E4AD03",
+      "byteCount": 846
+    },
+    {
+      "name": "c3-oracle-nar-operation-ledger-r3.js",
+      "sha256": "12DECB000777E374B0C9310B4405D1728A08D2095CE8CEC98D7BEED44BDDC6D6",
+      "byteCount": 2175
+    },
+    {
+      "name": "c3-oracle-nar-operation-ledger-r3-qa.js",
+      "sha256": "5C799B545895AC5C721B5F6FC9F0A4FA5FB26C620453CAE011469FAC3D76F3E4",
+      "byteCount": 640
+    },
+    {
+      "name": "c3-oracle-ledger-r2.js",
+      "sha256": "14007C871DF76353267F764D39A54C0F9127BCD3C685071D36E69B971A3CD94E",
+      "byteCount": 7404
+    },
+    {
+      "name": "ICE_CORE_REPRESENTATION_C3_NORMATIVE_ACCOUNTING_DECISION_CANDIDATE_R3.md",
+      "sha256": "0C2FA835947880A078155C9EA5EA43F4F967085D18A1492C275DFF65B80C0CB9",
+      "byteCount": 19021
+    },
+    {
+      "name": "manifest.json",
+      "sha256": "06F35FA12AEAFF91FDA43BC10F6B7D7CFE9DCC8135BB1663DC785CA1433FCD15",
+      "byteCount": 1456
+    }
+  ]
+}
