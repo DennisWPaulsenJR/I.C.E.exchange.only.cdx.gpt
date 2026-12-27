@@ -1,0 +1,378 @@
+{
+  "task": "ICE-CORE-PERCEPTION-METHOD-EXECUTION-TRIPWIRE-QA-01",
+  "baseline": {
+    "repository": "D:\\Documents\\I.C.E.project",
+    "branch_initial": "master",
+    "branch_final": "master",
+    "head_initial": "808ed6d183e4b45f9e94e674a7a8c6023b673718",
+    "head_final": "808ed6d183e4b45f9e94e674a7a8c6023b673718",
+    "initial_worktree_status_entries": 198,
+    "final_worktree_status_entries": 198,
+    "target_path": "qa/contextual-pipeline-demo-integration-qa.js",
+    "target_initial_sha256": "8A21BC4E5C137C68DB2B4717F3C3DA12AF7E8161BE9FEBA5036B7142CABAAF32",
+    "target_initial_bytes": 20210,
+    "target_initial_lf_lines": 371,
+    "target_final_identity": {
+      "path": "qa/contextual-pipeline-demo-integration-qa.js",
+      "sha256": "2613be4973f3d629851f4a16d745c5c83e8b783c363135e1f7da69cf0f56fb82",
+      "bytes": 22584,
+      "line_count": 407,
+      "final_newline": true
+    },
+    "other_paths_changed_by_task": []
+  },
+  "method_invocation_evidence": {
+    "qualification": "Current source and returned descriptor expose no alternative registered-method invocation path; tripwire applies at the explicit VM invocation boundary.",
+    "demo_boundary": "demo bundle constructs restricted method descriptor and calls methodEligibility; no dispatcher",
+    "synthetic_invocation": {
+      "method_body_ran": false,
+      "thrown": "UNEXPECTED_REGISTERED_METHOD_INVOCATION:method.qa-harmless-tripwire:function",
+      "tripwire_count": 1,
+      "method_id": "method.qa-harmless-tripwire"
+    },
+    "ordinary_route_tripwire_count": 0,
+    "registry_boundary": "core-resource-method-registry.js exports descriptor validation/query/eligibility only; no executor",
+    "result_descriptor_callable": false
+  },
+  "environment": {
+    "platform": "Windows x64",
+    "node": "v25.9.0"
+  },
+  "source_identity_inventory": [
+    {
+      "path": "qa\\contextual-pipeline-demo-integration-qa.js",
+      "sha256": "2613be4973f3d629851f4a16d745c5c83e8b783c363135e1f7da69cf0f56fb82",
+      "bytes": 22584,
+      "line_count": 407,
+      "final_newline": true
+    },
+    {
+      "path": "core-resource-method-registry.js",
+      "sha256": "9c5dfad58ed3341860279ad538e19cdf6b8a1ffabc85f85b6c71555065011aaf",
+      "bytes": 17205,
+      "line_count": 155,
+      "final_newline": true
+    },
+    {
+      "path": "contextual-pipeline-demo-bundle.js",
+      "sha256": "8b94530302ca50c437cc7a3b0ed94706cb154b2dc0c72c77606e8fa55ab5fd46",
+      "bytes": 90279,
+      "line_count": 1383,
+      "final_newline": true
+    },
+    {
+      "path": "background.js",
+      "sha256": "3dc81a4bd0881104530c709cf892a4d426419835c0d5c56b57f59545df83ddda",
+      "bytes": 551667,
+      "line_count": 10017,
+      "final_newline": true
+    },
+    {
+      "path": "content.js",
+      "sha256": "fbe03a0000f72ac3fa18b186838e2574bfbeda5a456e8704aa9c7602c6d86e31",
+      "bytes": 53766,
+      "line_count": 1519,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\contextual-pipeline-demo-qa.js",
+      "sha256": "4f4118ad2d19165677f4b7e91f9c403b89a20694834d384f418153689a6ede9c",
+      "bytes": 4630,
+      "line_count": 44,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\contextual-pipeline-demo-browser-qa.js",
+      "sha256": "6a16740a898de5be3a0bc4ce5a574f17e3cec8d244a096cecb1f850a6c2aec55",
+      "bytes": 3000,
+      "line_count": 51,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\contextual-perception-qa.js",
+      "sha256": "c69a63371c04796a530c57c16c17e28fe0480d9303d66db869b2973939359a57",
+      "bytes": 14167,
+      "line_count": 211,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\contextual-situation-assembler-qa.js",
+      "sha256": "68187e93c9e184e31bb1f2a87a6e1c568e525f1b024fb8a45a91b931e1f30156",
+      "bytes": 10981,
+      "line_count": 187,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\inquiry-plan-qa.js",
+      "sha256": "9c9646343e47633dd499e259d1719a56c9aa2ed61f7fbc8bb94bd23fdea38b84",
+      "bytes": 12374,
+      "line_count": 109,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\inquiry-valuation-qa.js",
+      "sha256": "24e335f07ac00d5b017fa2fe4e936a548838e7400917fb1a30397a5350cf56e6",
+      "bytes": 18920,
+      "line_count": 265,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\canonical-observation-adapter-qa.js",
+      "sha256": "12a090a8d5d612cd7aedf2c4c4eb9ec8de4fa8aecd4332bfa2821f249cd6e77c",
+      "bytes": 9349,
+      "line_count": 195,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\multi-input-source-normalizer-qa.js",
+      "sha256": "b2f5c340a596bfbf5a62aac7f7292faf82e54d9e0973f70e4f94fdf39ed0fb07",
+      "bytes": 16930,
+      "line_count": 213,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\temporal-discourse-r34-qa.js",
+      "sha256": "13e4b761805a74f35b5cfc6ded24b3e259c61a7204fa052cae2cdaef357986a7",
+      "bytes": 4143,
+      "line_count": 48,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\propositional-comprehension-r32-qa.js",
+      "sha256": "5a1a753f689dc5858f30c34b59c3bd231e3278a98cf37ccdcdde93cd26d60653",
+      "bytes": 1246,
+      "line_count": 2,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\discourse-comprehension-r33-qa.js",
+      "sha256": "cdece2a61698eb78c0a0e49ea170c659c07fccef21f81338215685c00ab120c4",
+      "bytes": 1341,
+      "line_count": 2,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\governed-reference-resolution-r31-qa.js",
+      "sha256": "de90b27e5e89bf0909aaec226bd10291d3b9cec1d1b575e8f36633606130c08d",
+      "bytes": 1426,
+      "line_count": 2,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\causal-evidence-governance-r39-qa.js",
+      "sha256": "a44af62d65c8bec470b1bfb09ee81f6cf5a15a58af5511e86058edaff2f5d9c4",
+      "bytes": 2210,
+      "line_count": 1,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\observation-engine-qa.js",
+      "sha256": "4068cf75fd5fa6ffaa73c1c49f1b30cde9801124f6519f725160a693418be194",
+      "bytes": 7355,
+      "line_count": 117,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\resource-method-registry-qa.js",
+      "sha256": "50c6c66cf9f48ec8d2a6955dfd010ff12548eb5b61ed739fd673c82f555d3899",
+      "bytes": 11875,
+      "line_count": 138,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\source-set-admission-qa.js",
+      "sha256": "0b5f517e6ba7b14023277ba25ba265d22636273ca1d671117dcdd6629a715f23",
+      "bytes": 9065,
+      "line_count": 143,
+      "final_newline": true
+    },
+    {
+      "path": "qa\\source-set-ephemeral-selection-registry-qa.js",
+      "sha256": "fa6ff17dfb013b81bf4fb1a7e279c4428e3ae8808e65e4026dea49cd663330d7",
+      "bytes": 10956,
+      "line_count": 127,
+      "final_newline": true
+    }
+  ],
+  "prior_reference_identities": [
+    {
+      "path": "CDX_TO_GPT/ICE_CORE_PERCEPTION_FOUNDATION_READINESS_R1/ICE_CORE_PERCEPTION_EXECUTION_AND_INTEGRATION_MAP_R1.md",
+      "commit": "8e154b3cdc5d4c3206c9749fef4d564072f43691",
+      "git_blob_sha": "57ce109584a042a1c952b22c2eb13bdeb8e80873",
+      "repository": "DennisWPaulsenJR/I.C.E.exchange.only.cdx.gpt"
+    },
+    {
+      "path": "CDX_TO_GPT/ICE_CORE_PERCEPTION_FOUNDATION_READINESS_R1/ICE_CORE_PERCEPTION_FIRST_IMPLEMENTATION_RECOMMENDATION_R1.md",
+      "commit": "81d3a5203561885aeef30c9be4586659096f4656",
+      "git_blob_sha": "1a47f80237772cfa8a682c5633bb7113878e33d0",
+      "repository": "DennisWPaulsenJR/I.C.E.exchange.only.cdx.gpt"
+    },
+    {
+      "path": "CDX_TO_GPT/ICE_CORE_PERCEPTION_EPHEMERAL_BRIDGE_INTEGRATION_QA_R1",
+      "commit": "6a3e192cb4e2d2f78443294550b828ad3b175fc1",
+      "repository": "DennisWPaulsenJR/I.C.E.exchange.only.cdx.gpt"
+    }
+  ],
+  "executed_commands": [
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node --check qa/contextual-pipeline-demo-integration-qa.js",
+      "checks": null
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/contextual-pipeline-demo-integration-qa.js",
+      "checks": 107
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/contextual-pipeline-demo-integration-qa.js",
+      "checks": 107
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/contextual-pipeline-demo-qa.js",
+      "checks": 22,
+      "qualification": "browser NOT_RUN"
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/contextual-pipeline-demo-browser-qa.js",
+      "checks": 18,
+      "qualification": "static only; browser NOT_RUN"
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/contextual-perception-qa.js",
+      "checks": 351
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/contextual-situation-assembler-qa.js",
+      "checks": 180
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/inquiry-plan-qa.js",
+      "checks": 48
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/inquiry-valuation-qa.js",
+      "checks": 262
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/canonical-observation-adapter-qa.js",
+      "count_kind": "named checks",
+      "checks": 19
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/multi-input-source-normalizer-qa.js",
+      "checks": 16,
+      "qualification": "20 synthetic candidates unresolved"
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/temporal-discourse-r34-qa.js",
+      "checks": 20
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/propositional-comprehension-r32-qa.js",
+      "checks": 9
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/discourse-comprehension-r33-qa.js",
+      "checks": 8
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/governed-reference-resolution-r31-qa.js",
+      "checks": 6
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/causal-evidence-governance-r39-qa.js",
+      "checks": 28
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/observation-engine-qa.js",
+      "checks": null,
+      "qualification": "no count emitted"
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/resource-method-registry-qa.js",
+      "checks": 32
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/source-set-admission-qa.js",
+      "checks": 38
+    },
+    {
+      "exit_code": 0,
+      "result": "PASS",
+      "command": "node qa/source-set-ephemeral-selection-registry-qa.js",
+      "checks": 30
+    }
+  ],
+  "existing_suite_emitted_checks": 1087,
+  "new_qa_emitted_checks_twice": 214,
+  "total_counted_checks": 1301,
+  "uncounted_existing_passes": 1,
+  "deliverable_identity_inventory": [
+    {
+      "path": "ICE_CORE_PERCEPTION_METHOD_EXECUTION_TRIPWIRE_QA_REPORT_R1.md",
+      "sha256": "e2a33f0490de209492cd182f16077b6e92904c6d049fcd4f55789366682ed905",
+      "bytes": 5254,
+      "line_count": 61,
+      "final_newline": true
+    },
+    {
+      "path": "contextual-pipeline-demo-integration-qa.js",
+      "sha256": "2613be4973f3d629851f4a16d745c5c83e8b783c363135e1f7da69cf0f56fb82",
+      "bytes": 22584,
+      "line_count": 407,
+      "final_newline": true
+    },
+    {
+      "path": "ICE_CORE_PERCEPTION_METHOD_EXECUTION_TRIPWIRE_QA_COMPLETION_REPORT_R1.md",
+      "sha256": "e143565768a6c6fd8c158638c3ae3f4b4e1a282736546a5c7f0c03f91a656f15",
+      "bytes": 1611,
+      "line_count": 17,
+      "final_newline": true
+    }
+  ],
+  "limitations": [
+    "No real browser was launched.",
+    "Popup UI and actual Chrome transport were not exercised.",
+    "No runtime/contract/configuration/C3-R3 changes.",
+    "No source repository staging, commit, or push."
+  ],
+  "exchange_destination": "CDX_TO_GPT/ICE_CORE_PERCEPTION_METHOD_EXECUTION_TRIPWIRE_QA_R1",
+  "exchange_publication_authorized": true
+}
