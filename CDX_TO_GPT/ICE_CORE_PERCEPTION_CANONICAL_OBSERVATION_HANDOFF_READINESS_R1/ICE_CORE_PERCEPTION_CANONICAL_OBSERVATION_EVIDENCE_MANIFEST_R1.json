@@ -49,8 +49,8 @@
   "manifestSelfIdentity": "Excluded to avoid recursive self-hash; reported by final response",
   "exchangePublication": {
     "repository": "DennisWPaulsenJR/I.C.E.exchange.only.cdx.gpt",
-    "commitSha": "6b61d84fe6a61bade447fc645d3b1642b133e24a",
-    "fetchBackVerification": "Exact text comparison to be performed at finalized exchange commit before completion",
+    "commitSha": "116724e6b49206fedd782ddb6c72414a6b6ea787",
+    "fetchBackVerification": "All five artifacts fetched at commit 116724e6b49206fedd782ddb6c72414a6b6ea787 and exact base64-decoded bytes matched local files",
     "destination": "CDX_TO_GPT/ICE_CORE_PERCEPTION_CANONICAL_OBSERVATION_HANDOFF_READINESS_R1/"
   },
   "executedTests": [
