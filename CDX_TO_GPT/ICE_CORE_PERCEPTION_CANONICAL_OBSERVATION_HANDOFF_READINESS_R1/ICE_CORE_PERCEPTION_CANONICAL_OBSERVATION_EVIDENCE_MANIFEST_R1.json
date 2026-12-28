@@ -6,32 +6,32 @@
   },
   "deliverables": [
     {
-      "sha256": "BA22203A6B32CFAD2DE348FFBCAC58CBF4A6F0E17AC01CB4FB32C01C6EF08AB9",
-      "byteCount": 15634,
       "fileName": "ICE_CORE_PERCEPTION_CANONICAL_OBSERVATION_HANDOFF_READINESS_REPORT_R1.md",
+      "sha256": "BA22203A6B32CFAD2DE348FFBCAC58CBF4A6F0E17AC01CB4FB32C01C6EF08AB9",
       "finalLF": true,
+      "byteCount": 15634,
       "lfLineCount": 74
     },
     {
-      "sha256": "32BB6123DEB32FED588E6E4196D82CED427B887FDBF28F319C97F438BBAF0C6D",
-      "byteCount": 7470,
       "fileName": "ICE_CORE_PERCEPTION_CANONICAL_OBSERVATION_SOURCE_TRACEABILITY_MATRIX_R1.csv",
+      "sha256": "32BB6123DEB32FED588E6E4196D82CED427B887FDBF28F319C97F438BBAF0C6D",
       "finalLF": true,
+      "byteCount": 7470,
       "lfLineCount": 19
     },
     {
-      "sha256": "90B906BFC4B555891AAFA3485217A49EEE573FE9C7C29D2609640E21E8E9731C",
-      "byteCount": 8966,
       "fileName": "ICE_CORE_PERCEPTION_CANONICAL_OBSERVATION_GAP_AND_DEPENDENCY_ANALYSIS_R1.md",
+      "sha256": "90B906BFC4B555891AAFA3485217A49EEE573FE9C7C29D2609640E21E8E9731C",
       "finalLF": true,
+      "byteCount": 8966,
       "lfLineCount": 54
     },
     {
-      "sha256": "014F09CFBD7A3896CB334D14E1429766506C8D56ACEC0BEA3243D6CB82AD83B5",
-      "byteCount": 3757,
       "fileName": "ICE_CORE_PERCEPTION_CANONICAL_OBSERVATION_HANDOFF_COMPLETION_REPORT_R1.md",
+      "sha256": "9BF483E1E34DA3443E5E7753E4A08D6459C045A6CD59B549A0259FCC7199C914",
       "finalLF": true,
-      "lfLineCount": 57
+      "byteCount": 3945,
+      "lfLineCount": 58
     }
   ],
   "repository": {
@@ -49,8 +49,8 @@
   "manifestSelfIdentity": "Excluded to avoid recursive self-hash; reported by final response",
   "exchangePublication": {
     "repository": "DennisWPaulsenJR/I.C.E.exchange.only.cdx.gpt",
-    "commitSha": "PENDING",
-    "fetchBackVerification": "PENDING",
+    "commitSha": "6b61d84fe6a61bade447fc645d3b1642b133e24a",
+    "fetchBackVerification": "Exact text comparison to be performed at finalized exchange commit before completion",
     "destination": "CDX_TO_GPT/ICE_CORE_PERCEPTION_CANONICAL_OBSERVATION_HANDOFF_READINESS_R1/"
   },
   "executedTests": [
