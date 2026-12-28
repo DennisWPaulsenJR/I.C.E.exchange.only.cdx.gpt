@@ -1,0 +1,708 @@
+{
+  "repository": {
+    "finalBranch": "master",
+    "finalHead": "808ed6d183e4b45f9e94e674a7a8c6023b673718",
+    "initialBranch": "master",
+    "localRoot": "D:\\Documents\\I.C.E.project",
+    "sourceRepoCommitOrPush": false,
+    "trackedSourceChanges": false,
+    "initialHead": "808ed6d183e4b45f9e94e674a7a8c6023b673718",
+    "finalWorktreeStatusEntries": 198,
+    "identity": "DennisWPaulsenJR/I.C.E.project",
+    "initialWorktreeStatusEntries": 198,
+    "qualification": "Context Lock QA emitted qa-output/latest-context-lock-qa.json; prior ignored-file state unknown"
+  },
+  "publication": {
+    "repository": "DennisWPaulsenJR/I.C.E.exchange.only.cdx.gpt",
+    "commitSha": "PENDING",
+    "destination": "CDX_TO_GPT/ICE_CORE_COMPREHENSION_AND_SCOPE_MASTERY_READINESS_R1/",
+    "fetchBack": "PENDING"
+  },
+  "passingSuitesWithoutNumericCount": [
+    "qa/observation-engine-qa.js",
+    "qa/entity-identity-admission-authority-qa.js"
+  ],
+  "manifestSelfHash": "Omitted to prevent recursive hash; report in final response",
+  "deliverables": [
+    {
+      "finalLF": true,
+      "byteCount": 10097,
+      "lfLineCount": 66,
+      "sha256": "5DD8DC4BCB1F57756009455E1BB6A251B47531AC59ADCCE799BC63416F1F21B1",
+      "fileName": "ICE_CORE_COMPREHENSION_AND_SCOPE_MASTERY_READINESS_REPORT_R1.md"
+    },
+    {
+      "finalLF": true,
+      "byteCount": 7607,
+      "lfLineCount": 20,
+      "sha256": "FEE622F3E6EE504A4AAED37BBE12313491EA9F4A807ED2BC3F253A0060DFFB2E",
+      "fileName": "ICE_CORE_COMPREHENSION_CAPABILITY_TRACEABILITY_MATRIX_R1.csv"
+    },
+    {
+      "finalLF": true,
+      "byteCount": 7137,
+      "lfLineCount": 50,
+      "sha256": "0E08212FCFDAB0817CC38CE60D5D993AD0BD11F18A3012EB7431B564F6C2B7FC",
+      "fileName": "ICE_CORE_SCOPE_INTELLIGENCE_AND_BOUNDARY_ANALYSIS_R1.md"
+    },
+    {
+      "finalLF": true,
+      "byteCount": 8249,
+      "lfLineCount": 59,
+      "sha256": "E0F259497F17EBC4862C000F866AA6BE098B7C9C133FE0D5921B7144DCC271EA",
+      "fileName": "ICE_CORE_COMPREHENSION_MASTERY_TARGET_ARCHITECTURE_R1.md"
+    },
+    {
+      "finalLF": true,
+      "byteCount": 2766,
+      "lfLineCount": 35,
+      "sha256": "99DDB79CA4A83AB669C110053010EB33C79E62AD6B1400D94466F1696AE0F512",
+      "fileName": "ICE_CORE_COMPREHENSION_AND_SCOPE_MASTERY_COMPLETION_REPORT_R1.md"
+    }
+  ],
+  "testsNotEstablished": [
+    "Real browser popup/Chrome transport: not run; task did not authorize browser interaction",
+    "Full scriptural benchmark: not run; benchmark QA executed zero scriptural fixtures",
+    "General multilingual/multimodal and semantic-reference lifecycle QA: no matching integrated suite located"
+  ],
+  "inspectedSources": [
+    {
+      "byteCount": 4630,
+      "lfLineCount": 44,
+      "sha256": "4F4118AD2D19165677F4B7E91F9C403B89A20694834D384F418153689A6EDE9C",
+      "repositoryPath": "qa/contextual-pipeline-demo-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "22 PASS, browser NOT_RUN"
+    },
+    {
+      "byteCount": 14822,
+      "lfLineCount": 140,
+      "sha256": "836C924BE6A5FD3E5320FFC2FE0568C1F6CF9F5D4CCA4D89484306D3F3193718",
+      "repositoryPath": "qa/contextual-comprehension/ICE_CORE_SEMANTIC_REFERENCE_ALLOCATION_AND_CANDIDATE_INTELLIGENCE_LIFECYCLE_CONTRACT_R1.md",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "proposed non-operational lifecycle"
+    },
+    {
+      "byteCount": 2208,
+      "lfLineCount": 28,
+      "sha256": "08503DBCFC399CBD0610D0D7A701CE235493EB924AFA234E13A6A6C8376CE071",
+      "repositoryPath": "qa/entity-identity-admission-authority-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "PASS, no numeric count"
+    },
+    {
+      "byteCount": 19615,
+      "lfLineCount": 118,
+      "sha256": "E09644BF87EE808AE49E052DEC67D3442DBD76D809951BDAB1BD61E72C935E72",
+      "repositoryPath": "qa/inquiry-evidence-role-valuation-handoff-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "233 PASS"
+    },
+    {
+      "byteCount": 17480,
+      "lfLineCount": 139,
+      "sha256": "BEAA00F1EE2B229D6A5AA2B69970D5FD15F6359EAD7908C8C26ED7A3B3DB2819",
+      "repositoryPath": "qa/contextual-comprehension/COMPOSABLE_INTELLIGENCE_ARCHITECTURE_R1.md",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "candidate/resource/Lens architecture"
+    },
+    {
+      "byteCount": 17205,
+      "lfLineCount": 155,
+      "sha256": "9C5DFAD58ED3341860279AD538E19CDF6B8A1FFABC85F85B6C71555065011AAF",
+      "repositoryPath": "core-resource-method-registry.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "createRegistrySnapshot; queryRegistry; resourceEligibility; methodEligibility"
+    },
+    {
+      "byteCount": 29431,
+      "lfLineCount": 283,
+      "sha256": "B2C8E5E51B8F5BA531A58F5BFD29A6185020ADE8111721DC915E32164C002730",
+      "repositoryPath": "core-inquiry-evidence-role-producer.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "produceInquiryEvidenceRoleCandidates"
+    },
+    {
+      "byteCount": 1246,
+      "lfLineCount": 2,
+      "sha256": "5A1A753F689DC5858F30C34B59C3BD231E3278A98CF37CCDCDDE93CD26D60653",
+      "repositoryPath": "qa/propositional-comprehension-r32-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "9 PASS"
+    },
+    {
+      "byteCount": 20196,
+      "lfLineCount": 105,
+      "sha256": "BBD571BF4A571F245E31A48F4C740F568CA11D17E53FD2D95B88EDFDEBBF0C01",
+      "repositoryPath": "qa/inquiry-evidence-role-producer-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "150 PASS"
+    },
+    {
+      "byteCount": 1179,
+      "lfLineCount": 4,
+      "sha256": "EDE5E95858DC1D5D274818271A1A82D27DD84EC0D49E1298D8ACFB3BED891715",
+      "repositoryPath": "propositional-comprehension-runtime.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "proposition runtime exports"
+    },
+    {
+      "byteCount": 8947,
+      "lfLineCount": 152,
+      "sha256": "902E67D80DCFD082D57319D32431C5A255FC2E8F11F53C940BF9D64750EFF4FD",
+      "repositoryPath": "qa/contextual-comprehension/COMPOSABLE_INTELLIGENCE_CONTRACTS_R1.md",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "proposed record/authority boundaries"
+    },
+    {
+      "byteCount": 24391,
+      "lfLineCount": 218,
+      "sha256": "80D9A58CA90CC90F391DA1137B1B134EE484EF94F2368CC0FB5FCCB6C25D11AB",
+      "repositoryPath": "qa/contextual-comprehension/ICE_CORE_COMPREHENSION_AND_LENS_VALUE_PLACEMENT_READINESS_R1.md",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "existing bounded capability/readiness assessment"
+    },
+    {
+      "byteCount": 9617,
+      "lfLineCount": 137,
+      "sha256": "424FA444F5F825359EC2C124BDBA14D7EBC278FCF4DE5D145BF3CACC115444AF",
+      "repositoryPath": "lens-reference-compatibility-runtime.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "resolveLensReferenceCompatibility"
+    },
+    {
+      "byteCount": 37417,
+      "lfLineCount": 402,
+      "sha256": "35CEEB6DBF2F10455C87329569AE73BCA23F9783DF6B33604F201A7F86C5CE99",
+      "repositoryPath": "qa/contextual-comprehension/ICE_CORE_INQUIRY_EVIDENCE_ROLE_PRODUCER_CONTRACT_R1.md",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "evidence-role producer contract"
+    },
+    {
+      "byteCount": 5447,
+      "lfLineCount": 103,
+      "sha256": "28FAF6FD2CE0C3C64ECFCDDB8EE8A20D58F80F594902327D6174DDFE4360661F",
+      "repositoryPath": "qa/core-scriptural-comprehension-benchmark-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "32 PASS; 0 scriptural, 2 synthetic, 1 deferred"
+    },
+    {
+      "byteCount": 21527,
+      "lfLineCount": 390,
+      "sha256": "0BF576A33DD855B26126F45987C0D3D6B05E17842ABD1C247A6CB46782C7B059",
+      "repositoryPath": "core-contextual-situation-assembler.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "assembleContextualSituations"
+    },
+    {
+      "byteCount": 58679,
+      "lfLineCount": 1129,
+      "sha256": "FED861C90E0B94F4C902851146E8805661A8945618C71C7024F60A55091BCA86",
+      "repositoryPath": "qa/contextual-comprehension/ICE_CORE_GOVERNED_EVALUATION_SELECTION_BINDING_CONTRACT_R1.md",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "preparation boundary"
+    },
+    {
+      "byteCount": 3221,
+      "lfLineCount": 1,
+      "sha256": "17EB00FF9A7B231191A767BF4C914FB9A7EEF5835153DD6D658617CDC1EFBC6B",
+      "repositoryPath": "causal-claim-comprehension-runtime.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "causal claim runtime exports"
+    },
+    {
+      "byteCount": 22584,
+      "lfLineCount": 407,
+      "sha256": "2613BE4973F3D629851F4A16D745C5C83E8B783C363135E1F7DA69CF0F56FB82",
+      "repositoryPath": "qa/contextual-pipeline-demo-integration-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "107 PASS synthetic stubs"
+    },
+    {
+      "byteCount": 8625,
+      "lfLineCount": 266,
+      "sha256": "1FDCA865714C9B0741A211CFE6B901C1B46913979295D293922724602662D17D",
+      "repositoryPath": "qa/causal-claim-comprehension-r37-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "37 PASS"
+    },
+    {
+      "byteCount": 15171,
+      "lfLineCount": 113,
+      "sha256": "35C71D227D0B0FD54F7375C870D127A0CC4D63E3B4F7D4F40D5897C3D386A138",
+      "repositoryPath": "qa/contextual-comprehension/COMPOSABLE_INTELLIGENCE_ACCEPTANCE_AUDIT_R1.md",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "acceptance audit"
+    },
+    {
+      "byteCount": 4320,
+      "lfLineCount": 29,
+      "sha256": "15BA13F993423EEB30D94ED550138008659531E9E51BA3FB1BB9E1853FE65DB3",
+      "repositoryPath": "qa/source-local-semantic-builder-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "FAILED before assertions: missing chrome.tabs.onUpdated stub"
+    },
+    {
+      "byteCount": 9349,
+      "lfLineCount": 195,
+      "sha256": "12A090A8D5D612CD7AEDF2C4C4EB9EC8DE4FA8AECD4332BFA2821F249CD6E77C",
+      "repositoryPath": "qa/canonical-observation-adapter-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "19 named checks PASS"
+    },
+    {
+      "byteCount": 11303,
+      "lfLineCount": 27,
+      "sha256": "64A59C0AB79DE6FA47B34311A5016ECF90938D17CF303C82A41A2EF25AECAB97",
+      "repositoryPath": "qa/lens-reference-compatibility-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "26 PASS"
+    },
+    {
+      "byteCount": 26699,
+      "lfLineCount": 591,
+      "sha256": "6C6E1EA6AAAC2AC7A849780CAB8E5C4DF41D5AD8D7DA549D71A360FCB825BB05",
+      "repositoryPath": "core-contextual-perception.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "deriveContextualPerception"
+    },
+    {
+      "byteCount": 8595,
+      "lfLineCount": 234,
+      "sha256": "315A3F3692247CA404B32C749929AB9ED05D22FCF4D312DED6F6BE5FA2126070",
+      "repositoryPath": "THREAD_ARCHIVE/LENS_ARCHITECTURE.md",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "Lens independence section 4"
+    },
+    {
+      "byteCount": 16388,
+      "lfLineCount": 126,
+      "sha256": "33ADF8DB82B0C65D208854EEA9F1FD580C1E3C85CF53FA2720BD861DBE7B3308",
+      "repositoryPath": "qa/contextual-comprehension/ICE_CORE_FOUNDATIONAL_SEMANTIC_AND_EMBODIED_INTELLIGENCE_ARCHITECTURE_R1.md",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "foundational proposed direction"
+    },
+    {
+      "byteCount": 13918,
+      "lfLineCount": 143,
+      "sha256": "47EF58D90ED94D8A023F561C2D4855B7F4963BFB5F2ABBAF40874C216A0BBFDD",
+      "repositoryPath": "core-inquiry-plan.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "planInquiry"
+    },
+    {
+      "byteCount": 37144,
+      "lfLineCount": 589,
+      "sha256": "31D8164B6C47F46E6764FAAD98AA4120B8323B5E0CB33F097648E4654D26B613",
+      "repositoryPath": "qa/contextual-comprehension/ICE_CORE_INQUIRY_EVIDENCE_ROLE_VALUATION_HANDOFF_CONTRACT_R1.md",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "handoff contract"
+    },
+    {
+      "byteCount": 11219,
+      "lfLineCount": 331,
+      "sha256": "33FD95DEEB6C4B7FED0BB8C5B9BA0D8B7FC4EAE7E7871BC5DCED4106C3826CB0",
+      "repositoryPath": "core-canonical-observation-adapter.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "adaptCanonicalObservations; validateRecord; makeCandidate"
+    },
+    {
+      "byteCount": 11852,
+      "lfLineCount": 261,
+      "sha256": "37570FB1CC53F5E08534F6646645993D944DB4301B4A3591FF88B1071DABA9BD",
+      "repositoryPath": "THREAD_ARCHIVE/SEMANTIC_PROMOTION_ARCHITECTURE.md",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "promotion ladder and criteria"
+    },
+    {
+      "byteCount": 18920,
+      "lfLineCount": 265,
+      "sha256": "24E335F07AC00D5B017FA2FE4E936A548838E7400917FB1A30397A5350CF56E6",
+      "repositoryPath": "qa/inquiry-valuation-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "262 PASS"
+    },
+    {
+      "byteCount": 11081,
+      "lfLineCount": 417,
+      "sha256": "161E21B15B24AC0C68D973A2F5D2C6D31001816C117F75D0A9C79C2BEF28EFD8",
+      "repositoryPath": "THREAD_ARCHIVE/SEMANTIC_ONTOLOGY_BACKBONE_ARCHITECTURE.md",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "semantic ontology architecture"
+    },
+    {
+      "byteCount": 11530,
+      "lfLineCount": 128,
+      "sha256": "F6ABAC6B53278C021A24B29DC7E58DDF7AA301341FC9F29FF37B23DA30FD2691",
+      "repositoryPath": "docs/architecture/ICE_CORE_INTELLIGENCE_DIRECTIVES_R1.md",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "proposed Core/Lens direction; CIDR-01"
+    },
+    {
+      "byteCount": 551667,
+      "lfLineCount": 10017,
+      "sha256": "3DC81A4BD0881104530C709CF892A4D426419835C0D5C56B57F59545DF83DDDA",
+      "repositoryPath": "background.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "runContextualPipelineDemo; captureSources; buildSourceLocalSemanticRecordsFromCapture; createObservationRecord(s); runFullAnalysisPipeline; runtime listener; createFocusLens/createScopeLens/createDepthLens"
+    },
+    {
+      "byteCount": 9350,
+      "lfLineCount": 101,
+      "sha256": "6923125B01022A467F65CE34876F1168B3577E7BDE90205F294DF4A27896D7DF",
+      "repositoryPath": "qa/lens-definition-contract-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "25 PASS"
+    },
+    {
+      "byteCount": 41792,
+      "lfLineCount": 98,
+      "sha256": "8335BE6DB7C411BBC013AA524F6C0ACFB81DC687686D8A666686C1342852EFF4",
+      "repositoryPath": "core-governed-evaluation-selection-binding.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "prepareGovernedEvaluationSelection"
+    },
+    {
+      "byteCount": 8017,
+      "lfLineCount": 111,
+      "sha256": "92A2CFBE03BF949FA0EE017329D432FEA6DE82F35FB45222E073C806B761B0BD",
+      "repositoryPath": "lens-definition-contract-runtime.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "validateLensDefinition"
+    },
+    {
+      "byteCount": 3000,
+      "lfLineCount": 51,
+      "sha256": "6A16740A898DE5BE3A0BC4CE5A574F17E3CEC8D244A096CECB1F850A6C2AEC55",
+      "repositoryPath": "qa/contextual-pipeline-demo-browser-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "18 static PASS, browser NOT_RUN"
+    },
+    {
+      "byteCount": 25609,
+      "lfLineCount": 640,
+      "sha256": "AFEF05A12E99E4841F3B4981A4AD459532FB01116EF67F75A8564D2081311D20",
+      "repositoryPath": "qa/context-lock-qa.js",
+      "finalLF": false,
+      "relevantSymbolsOrOutcome": "FAILED before QA: Playwright Chromium executable absent; generated ignored output path"
+    },
+    {
+      "byteCount": 1474,
+      "lfLineCount": 4,
+      "sha256": "085D331F327D77E08BF6D5401CFB1DB03AC563CA0171E0B3DCD3FDB44A739BA3",
+      "repositoryPath": "discourse-comprehension-runtime.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "discourse runtime exports"
+    },
+    {
+      "byteCount": 10981,
+      "lfLineCount": 187,
+      "sha256": "68187E93C9E184E31BB1F2A87A6E1C568E525F1B024FB8A45A91B931E1F30156",
+      "repositoryPath": "qa/contextual-situation-assembler-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "180 PASS"
+    },
+    {
+      "byteCount": 55035,
+      "lfLineCount": 333,
+      "sha256": "46B3C9524041DAF2D0946123424201CFFF50866FAC774EF1CBDBEEF697F3C09D",
+      "repositoryPath": "qa/contextual-comprehension/ICE_CORE_INQUIRY_VALUATION_CONTRACT_R1.md",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "valuation scope"
+    },
+    {
+      "byteCount": 2397,
+      "lfLineCount": 35,
+      "sha256": "CFC3B96FF99426288A5E017D84E8066A1A9595AD4D81DBA5C45A90A23DDF026F",
+      "repositoryPath": "source-local-semantic-builder-runtime.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "buildSourceLocalSemanticRecords"
+    },
+    {
+      "byteCount": 24698,
+      "lfLineCount": 378,
+      "sha256": "BDEA1FE0467E07B3CAE7BDC3193E46A1D7DDA2E83AC85CA09FB7260986E76E20",
+      "repositoryPath": "core-inquiry-valuation.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "valuateInquiry"
+    },
+    {
+      "byteCount": 1341,
+      "lfLineCount": 2,
+      "sha256": "CDECE2A61698EB78C0A0E49EA170C659C07FCCEF21F81338215685C00AB120C4",
+      "repositoryPath": "qa/discourse-comprehension-r33-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "8 PASS"
+    },
+    {
+      "byteCount": 5592,
+      "lfLineCount": 55,
+      "sha256": "833202B2098BAEABBCE17BF72E710DFF57B6011A770B9BB7D16AFF7B34F3ABA2",
+      "repositoryPath": "qa/contextual-comprehension/COMPOSABLE_INTELLIGENCE_INTEGRATION_AUDIT_R1.md",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "integration audit"
+    },
+    {
+      "byteCount": 15285,
+      "lfLineCount": 178,
+      "sha256": "F8E4D62E81A5C09FE0755FD4497D3624721A79C14F2860743B5764FDA20D88F4",
+      "repositoryPath": "lens-reference-registry-snapshot-runtime.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "validate snapshot"
+    },
+    {
+      "byteCount": 2576,
+      "lfLineCount": 1,
+      "sha256": "56F7D4477F80EDBF6C9450FF08ED1AE7E2354A4AA45E18AC6F19E9CD8E45EB28",
+      "repositoryPath": "qa/causal-scope-role-r40-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "80 PASS"
+    },
+    {
+      "byteCount": 7022,
+      "lfLineCount": 80,
+      "sha256": "59B605B7A4112D4D56B204229BB989F90A687F75F3B7EBFFACA433A612FE1F4D",
+      "repositoryPath": "qa/contextual-comprehension/COMPOSABLE_INTELLIGENCE_IMPLEMENTATION_DEPENDENCY_MAP_R1.md",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "dependency map"
+    },
+    {
+      "byteCount": 1397,
+      "lfLineCount": 3,
+      "sha256": "DF5FDAE609188FCDBF3755C98773619FB7EB0165E834284FE92368666DC636F1",
+      "repositoryPath": "causal-scope-role-runtime.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "causal scope role runtime exports"
+    },
+    {
+      "byteCount": 14167,
+      "lfLineCount": 211,
+      "sha256": "C69A63371C04796A530C57C16C17E28FE0480D9303D66DB869B2973939359A57",
+      "repositoryPath": "qa/contextual-perception-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "351 PASS"
+    },
+    {
+      "byteCount": 11875,
+      "lfLineCount": 138,
+      "sha256": "50C6C66CF9F48EC8D2A6955DFD010FF12548EB5B61ED739FD673C82F555D3899",
+      "repositoryPath": "qa/resource-method-registry-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "32 PASS"
+    },
+    {
+      "byteCount": 135474,
+      "lfLineCount": 3412,
+      "sha256": "63805874941524C6F20005EDB74374AC6155A83E0D356FC7D6A7D9812B6E0772",
+      "repositoryPath": "popup.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "runContextualPipelineDemoFromPopup"
+    },
+    {
+      "byteCount": 53766,
+      "lfLineCount": 1519,
+      "sha256": "FBE03A0000F72AC3FA18B186838E2574BFBEDA5A456E8704AA9C7602C6D86E31",
+      "repositoryPath": "content.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "buildCapturePageText; persistCapture; capturePageTextEphemeral; capture message listeners"
+    },
+    {
+      "byteCount": 10678,
+      "lfLineCount": 37,
+      "sha256": "BCBC4E8281505082F34F6B0CCCA0A09EF2EF946D0D60845EB492AE627BBB8B07",
+      "repositoryPath": "qa/lens-reference-registry-snapshot-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "51 PASS"
+    },
+    {
+      "byteCount": 22189,
+      "lfLineCount": 196,
+      "sha256": "48B5BF6EE62B579B673950920ABD7CC18C318B7263B16EC3835C85F250BF64A3",
+      "repositoryPath": "core-inquiry-evidence-role-valuation-handoff.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "handoffInquiryEvidenceRolesToValuation"
+    },
+    {
+      "byteCount": 12374,
+      "lfLineCount": 109,
+      "sha256": "9C9646343E47633DD499E259D1719A56C9AA2ED61F7FBC8BB94BD23FDEA38B84",
+      "repositoryPath": "qa/inquiry-plan-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "48 PASS"
+    },
+    {
+      "byteCount": 90279,
+      "lfLineCount": 1383,
+      "sha256": "8B94530302CA50C437CC7A3B0ED94706CB154B2DC0C72C77606E8FA55AB5FD46",
+      "repositoryPath": "contextual-pipeline-demo-bundle.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "deriveContextualPerception; assembleContextualSituations; planInquiry; demo core run"
+    },
+    {
+      "byteCount": 7355,
+      "lfLineCount": 117,
+      "sha256": "4068CF75FD5FA6FFAA73C1C49F1B30CDE9801124F6519F725160A693418BE194",
+      "repositoryPath": "qa/observation-engine-qa.js",
+      "finalLF": true,
+      "relevantSymbolsOrOutcome": "PASS, no numeric count"
+    }
+  ],
+  "environment": {
+    "node": "v25.9.0",
+    "platform": "Windows x64"
+  },
+  "exchangeEvidence": [
+    {
+      "path": "CDX_TO_GPT/ICE_CORE_PERCEPTION_FOUNDATION_READINESS_R1/ICE_CORE_PERCEPTION_EXECUTION_AND_INTEGRATION_MAP_R1.md",
+      "gitBlob": "57ce109584a042a1c952b22c2eb13bdeb8e80873",
+      "retrieved": true
+    },
+    {
+      "path": "CDX_TO_GPT/ICE_CORE_PERCEPTION_FOUNDATION_READINESS_R1/ICE_CORE_PERCEPTION_FIRST_IMPLEMENTATION_RECOMMENDATION_R1.md",
+      "gitBlob": "1a47f80237772cfa8a682c5633bb7113878e33d0",
+      "retrieved": true
+    }
+  ],
+  "numericReportedCheckTotal": 1690,
+  "executedTests": [
+    {
+      "reportedChecks": 19,
+      "command": "node qa/canonical-observation-adapter-qa.js",
+      "outcome": "19 named checks PASS; 32 fixtures, repeatability PASS",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 351,
+      "command": "node qa/contextual-perception-qa.js",
+      "outcome": "PASS; network 0; persistence 0",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 180,
+      "command": "node qa/contextual-situation-assembler-qa.js",
+      "outcome": "PASS; network 0; persistence 0",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 48,
+      "command": "node qa/inquiry-plan-qa.js",
+      "outcome": "PASS; retrieval/method/persistence 0",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 262,
+      "command": "node qa/inquiry-valuation-qa.js",
+      "outcome": "PASS; 31 fixtures; external/persistence 0",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 32,
+      "command": "node qa/resource-method-registry-qa.js",
+      "outcome": "PASS; retrieval/method/network/persistence 0",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 22,
+      "command": "node qa/contextual-pipeline-demo-qa.js",
+      "outcome": "PASS; Node simulation; browser NOT_RUN",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 107,
+      "command": "node qa/contextual-pipeline-demo-integration-qa.js",
+      "outcome": "PASS; synthetic Chrome/DOM; normal calls 0",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 18,
+      "command": "node qa/contextual-pipeline-demo-browser-qa.js",
+      "outcome": "PASS; static; browser NOT_RUN",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": null,
+      "command": "node qa/observation-engine-qa.js",
+      "outcome": "PASS, no numeric count",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 9,
+      "command": "node qa/propositional-comprehension-r32-qa.js",
+      "outcome": "PASS",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 8,
+      "command": "node qa/discourse-comprehension-r33-qa.js",
+      "outcome": "PASS",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 37,
+      "command": "node qa/causal-claim-comprehension-r37-qa.js",
+      "outcome": "PASS; network 0",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 150,
+      "command": "node qa/inquiry-evidence-role-producer-qa.js",
+      "outcome": "PASS; external/persistence 0",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 233,
+      "command": "node qa/inquiry-evidence-role-valuation-handoff-qa.js",
+      "outcome": "PASS; external effects 0",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 25,
+      "command": "node qa/lens-definition-contract-qa.js",
+      "outcome": "PASS; storage/network/browser 0",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 26,
+      "command": "node qa/lens-reference-compatibility-qa.js",
+      "outcome": "PASS; storage/network/browser 0",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 51,
+      "command": "node qa/lens-reference-registry-snapshot-qa.js",
+      "outcome": "PASS; storage/network/browser 0",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": null,
+      "command": "node qa/source-local-semantic-builder-qa.js",
+      "outcome": "TypeError before assertions: chrome.tabs.onUpdated undefined in VM",
+      "exitCode": 1
+    },
+    {
+      "reportedChecks": null,
+      "command": "node qa/entity-identity-admission-authority-qa.js",
+      "outcome": "PASS; no numeric count emitted",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": 80,
+      "command": "node qa/causal-scope-role-r40-qa.js",
+      "outcome": "PASS; fixtures 40; network 0",
+      "exitCode": 0
+    },
+    {
+      "reportedChecks": null,
+      "command": "node qa/context-lock-qa.js",
+      "outcome": "Playwright Chromium executable missing; no QA assertions; emitted qa-output/latest-context-lock-qa.json",
+      "exitCode": 1
+    },
+    {
+      "reportedChecks": 32,
+      "command": "node qa/core-scriptural-comprehension-benchmark-qa.js",
+      "outcome": "PASS; scriptural fixtures 0; synthetic 2; deferred 1",
+      "exitCode": 0
+    }
+  ],
+  "taskId": "ICE-CORE-COMPREHENSION-AND-SCOPE-MASTERY-READINESS-01"
+}
